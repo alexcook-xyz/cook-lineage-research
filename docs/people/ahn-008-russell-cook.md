@@ -1,8 +1,8 @@
-# Generation 4: Russell Cook (1916–1982)
+# Ahnentafel No. 8: Russell Cook (1916–1982)
 
-- **Lineage Position:** Great-Grandfather / Generation 4
+- **Lineage Position:** Great-Grandfather / Ahnentafel No. 8
 - **Lineage Proof Status:** **Proven**
-- **Direct Father:** [George William Cook (1852–1935)](gen-05-george-william-cook.md)
+- **Direct Father:** [George William Cook (1852–1935)](ahn-016-george-william-cook.md)
 - **Mother:** Emma Anna / Enna Janes (1894–1980)
 - **Spouse:** Anna Bell Sneed (or Hunt)
 

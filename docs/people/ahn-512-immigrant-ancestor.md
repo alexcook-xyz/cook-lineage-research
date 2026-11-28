@@ -1,4 +1,4 @@
-# Generation 10+: Transatlantic Immigrant Ancestor
+# Ahnentafel No. 512+: Transatlantic Immigrant Ancestor
 
 - **Lineage Position:** Earliest Colonial Immigrant Ancestor
 - **Lineage Proof Status:** **Unidentified / Under Active Investigation**
@@ -9,7 +9,7 @@
 
 ## 1. Status Overview: Why No Ship Can Be Named Yet
 
-Because **Generation 9** (`George Cook`, patented 400 acres in [Amelia County](https://en.wikipedia.org/wiki/Amelia_County,_Virginia "Central Virginia county formed in 1735 from Prince George and Brunswick counties; originally included modern Prince Edward County.") on 3 November 1750) bought his Virginia land with **40 shillings cash ([treasury right](# "Colonial land patent acquired through a cash payment of 5 shillings per 50 acres, distinct from headright grants based on passenger importation."))** rather than an immigrant **[headright](# "A legal grant of land given to settlers who paid the cost of transporting themselves or another passenger across the Atlantic.")** (`50 acres` per passenger transported across the Atlantic), no surviving ship manifest or port register links directly to him yet. In colonial Virginia, paying cash for frontier land was typical of second- or third-generation Virginians or internal migrants moving from older counties.
+Because **Ahnentafel No. 256** (`George Cook`, patented 400 acres in [Amelia County](https://en.wikipedia.org/wiki/Amelia_County,_Virginia "Central Virginia county formed in 1735 from Prince George and Brunswick counties; originally included modern Prince Edward County.") on 3 November 1750) bought his Virginia land with **40 shillings cash ([treasury right](# "Colonial land patent acquired through a cash payment of 5 shillings per 50 acres, distinct from headright grants based on passenger importation."))** rather than an immigrant **[headright](# "A legal grant of land given to settlers who paid the cost of transporting themselves or another passenger across the Atlantic.")** (`50 acres` per passenger transported across the Atlantic), no surviving ship manifest or port register links directly to him yet. In colonial Virginia, paying cash for frontier land was typical of second- or third-generation Virginians or internal migrants moving from older counties.
 
 **Any commercial online family tree claiming a specific ship (such as the *Mayflower*, *Ark and Dove*, or an arbitrary passenger list) for this Cook lineage is guessing without primary proof.**
 
@@ -31,7 +31,7 @@ Exhaustive sweeps of the **1704 Virginia Quit Rent Rolls** (all 20 surviving cou
 
 ## 3. Top Candidate: Spotsylvania County & The Musick Cluster
 
-The primary candidate for Generation 10 is the **George Cook** (wife **Sarah**) documented in [Spotsylvania County, Virginia](https://en.wikipedia.org/wiki/Spotsylvania_County,_Virginia "Central Virginia county founded in 1721 and named for colonial governor Alexander Spotswood, with its seat at Spotsylvania Courthouse.") (`1741–1748`):
+The primary candidate for Ahnentafel No. 512 is the **George Cook** (wife **Sarah**) documented in [Spotsylvania County, Virginia](https://en.wikipedia.org/wiki/Spotsylvania_County,_Virginia "Central Virginia county founded in 1721 and named for colonial governor Alexander Spotswood, with its seat at Spotsylvania Courthouse.") (`1741–1748`):
 
 1. **Devils Ditch Swamp Land Bounds (1742/43):** George Cook's 400-acre patent (*Patents 21:145–146*) literally cornered on *"George Musick and Nicholas Randalls Land"* on Devils Ditch Swamp.
 2. **Kinship & Neighborhood Continuity:** George Musick's family originated in [King and Queen](https://en.wikipedia.org/wiki/King_and_Queen_County,_Virginia "Tidewater/Middle Peninsula Virginia county created in 1691 from New Kent County.") (1704) and [King William](https://en.wikipedia.org/wiki/King_William_County,_Virginia "Middle Peninsula Virginia county formed in 1702 from King and Queen County along the Pamunkey and Mattaponi Rivers.") (1719) adjoining Harry Beverley—from whose daughter Catherine Stubblefield George Cook purchased land in 1741. In 1748, George Cook and Elexius Musick appeared adjacent to each other in Spotsylvania Court, and in 1780 Elexius Musick sold land to George Cooke Jr. on Sandy Creek in [Pittsylvania County](https://en.wikipedia.org/wiki/Pittsylvania_County,_Virginia "Southside Virginia county formed in 1767 from Halifax County along the Dan and Banister rivers.").

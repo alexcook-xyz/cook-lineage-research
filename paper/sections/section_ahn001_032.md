@@ -1,4 +1,4 @@
-# Generations 1 through 6: Reverse-Chronological Proof from the Living Subject (Generation 1) to George W. Cook (c. 1813–1873) and Methodological Audit of Modern & Kentucky Records
+# Ahnentafel Nos. 1 through 32: Reverse-Chronological Proof from the Living Subject (Ahnentafel No. 1) to George W. Cook (c. 1813–1873) and Methodological Audit of Modern & Kentucky Records
 
 **Author:** Cook Lineage Research Project contributors
 
@@ -6,41 +6,41 @@
 
 ## Methodological Scope and Evidentiary Standards
 
-This section establishes the patrilineal descent of the living subject (Generation 1; personal details withheld) backward across six generations to **George W. Cook** (born circa 1813, Pittsylvania County, Virginia; died by September 1873, Adair County, Kentucky). Every parent–child link is evaluated against the five elements of the Genealogical Proof Standard (GPS): (1) reasonably exhaustive research, (2) complete and accurate source citations following *The Chicago Manual of Style* (notes and bibliography) and *Evidence Explained*, (3) analysis and correlation of independent evidence, (4) resolution of conflicting evidence, and (5) a soundly reasoned, coherently written conclusion.[^1]
+This section establishes the patrilineal descent of the living subject (Ahnentafel No. 1; personal details withheld) backward across six generations to **George W. Cook** (born circa 1813, Pittsylvania County, Virginia; died by September 1873, Adair County, Kentucky). Every parent–child link is evaluated against the five elements of the Genealogical Proof Standard (GPS): (1) reasonably exhaustive research, (2) complete and accurate source citations following *The Chicago Manual of Style* (notes and bibliography) and *Evidence Explained*, (3) analysis and correlation of independent evidence, (4) resolution of conflicting evidence, and (5) a soundly reasoned, coherently written conclusion.[^1]
 
 To maintain strict documentary integrity, this section distinguishes throughout between **original images and verbatim transcriptions directly inspected during this review** and **secondary or uninspected citations carried forward from the project's prior working papers**—specifically the 25 November 2026 working proof paper and the Second-Pass peer-review audit.[^2] Earlier workspace drafts containing fabricated vital dates, invented Kentucky death certificate numbers, and non-existent numerical Adair County deed and will books (`DB 3:116`, `DB 4:214`, `WB G:342`—Adair County uses lettered books `T`, `X`, `Z`, and `M`) have been quarantined and explicitly refuted where necessary.[^3]
 
 ---
 
-## Summary of Proven Generations 1–6
+## Summary of Proven Ahnentafel Nos. 1–32
 
-| Gen | Subject | Vital Dates (Verified) | Primary Geographic Loci | Key Proving Records | GPS Status |
+| Ahn. No. | Subject | Vital Dates (Verified) | Primary Geographic Loci | Key Proving Records | GPS Status |
 |---|---|---|---|---|---|
 | **1** | **Living subject (details withheld)** | — | Kentucky | Privately held records (living person; not published) | **Proven** (privately held evidence) |
-| **2** | **Living line member (details withheld)** | — | Kentucky | Privately held records (living person; not published); parents' public obituaries in Generation 3 | **Proven** (privately held evidence) |
-| **3** | **Arlin Cook** (Birth Index: *Harlin Cook*) | 24 Aug 1935 – 15 Dec 1991 | Adair & Taylor Cos., KY | 1991 Columbia obituary (`Arlin Cook Obituary.jpg`, age 56, died Sunday); prior project citations to SSA Numident (`Russel Cook` / `Anna B. Sneed`), 1935 KY Birth Index (`Harlin Cook`), and 1940/1950 Adair censuses | **Proven** (Maternal *Sneed*/*Hunt* note segregated) |
-| **4** | **Russell Cook** | 28 Nov 1916 – 8 Jan 1982 | Columbia, Adair Co., KY | WWII Draft Card (`Russell Cook WWII Draft Card .png`, Serial 1836, DOB `Nov. 28, 1916`, mother `Mrs. Anna Cook`); FAG `#96831073`; prior project citations to 1916 KY Birth Index (`Anna Jeans`), 1920/1930 censuses, & 1949 James Robert Cook IN death cert/obit | **Proven** |
-| **5** | **George William Cook** (*"The Bridge"*) | 26 Feb 1852 – 16 Jul 1935 | Russell's Creek, Columbia, Adair Co., KY | 1911 Adair Marriage Bond & Certificate (Vol. 22:490–491, age 58, `1st` marriage); 1935 KY Death Cert `#18658` (mother `Cole`, father `George Cook`); 1877 Adair heirship deed (`DB Z:195`); 1900/1906 will of Eliza E. Cook (`WB M:133–134`); 1860 & 1870 Adair censuses; FAG `#96831073`, `#121437185` | **Proven** (Direct courthouse & vital proof) |
-| **6** | **George W. Cook** | b. c. 1813 – d. by Sep 1873 | Pittsylvania Co., VA → Cumberland & Adair Cos., KY | 1860 Adair census (`PITTSYLVANIA VA`, dw. 727); 1870 Adair census (`VIRGINIA`, dw. 39); 1877 heirship deed (`DB Z:195`, 142 ac Russell's Creek); Eliza E. Cook will (`WB M:133–134`); Adair sibling/nephew records (`James` 1860/1870 censuses & 1890/1893 will `WB M:7`; `Henry` 1860 census); FAG `#121437107`, `#121437185`, `#90897166` | **Proven** (Links to Gen 7 in Pittsylvania Co., VA) |
+| **2** | **Living line member (details withheld)** | — | Kentucky | Privately held records (living person; not published); parents' public obituaries in Ahnentafel No. 4 | **Proven** (privately held evidence) |
+| **4** | **Arlin Cook** (Birth Index: *Harlin Cook*) | 24 Aug 1935 – 15 Dec 1991 | Adair & Taylor Cos., KY | 1991 Columbia obituary (`Arlin Cook Obituary.jpg`, age 56, died Sunday); prior project citations to SSA Numident (`Russel Cook` / `Anna B. Sneed`), 1935 KY Birth Index (`Harlin Cook`), and 1940/1950 Adair censuses | **Proven** (Maternal *Sneed*/*Hunt* note segregated) |
+| **8** | **Russell Cook** | 28 Nov 1916 – 8 Jan 1982 | Columbia, Adair Co., KY | WWII Draft Card (`Russell Cook WWII Draft Card .png`, Serial 1836, DOB `Nov. 28, 1916`, mother `Mrs. Anna Cook`); FAG `#96831073`; prior project citations to 1916 KY Birth Index (`Anna Jeans`), 1920/1930 censuses, & 1949 James Robert Cook IN death cert/obit | **Proven** |
+| **16** | **George William Cook** (*"The Bridge"*) | 26 Feb 1852 – 16 Jul 1935 | Russell's Creek, Columbia, Adair Co., KY | 1911 Adair Marriage Bond & Certificate (Vol. 22:490–491, age 58, `1st` marriage); 1935 KY Death Cert `#18658` (mother `Cole`, father `George Cook`); 1877 Adair heirship deed (`DB Z:195`); 1900/1906 will of Eliza E. Cook (`WB M:133–134`); 1860 & 1870 Adair censuses; FAG `#96831073`, `#121437185` | **Proven** (Direct courthouse & vital proof) |
+| **32** | **George W. Cook** | b. c. 1813 – d. by Sep 1873 | Pittsylvania Co., VA → Cumberland & Adair Cos., KY | 1860 Adair census (`PITTSYLVANIA VA`, dw. 727); 1870 Adair census (`VIRGINIA`, dw. 39); 1877 heirship deed (`DB Z:195`, 142 ac Russell's Creek); Eliza E. Cook will (`WB M:133–134`); Adair sibling/nephew records (`James` 1860/1870 censuses & 1890/1893 will `WB M:7`; `Henry` 1860 census); FAG `#121437107`, `#121437185`, `#90897166` | **Proven** (Links to Ahn. 64 in Pittsylvania Co., VA) |
 
 ---
 
-## Reverse-Chronological Proof Arguments (Generations 1 → 6)
+## Reverse-Chronological Proof Arguments (Ahnentafel Nos. 1 → 32)
 
-### Generation 1 → Generation 2: Living subject to living line member
+### Ahnentafel No. 1 → Ahnentafel No. 2: Living subject to living line member
 
 The subject of this study and his father are living persons. Their vital dates, places, parents, and identity records are withheld from this public section. The father-to-child link is supported by records held privately by the project. Researchers who need that evidence may request it through a GitHub issue.
 
-### Generation 2 → Generation 3: Living line member to Arlin Cook (1935–1991)
+### Ahnentafel No. 2 → Ahnentafel No. 4: Living line member to Arlin Cook (1935–1991)
 
-The Generation 2 man is the son of **Arlin Cook** (born 24 August 1935, Adair County, Kentucky; died 15 December 1991, Columbia, Adair County, Kentucky) and **Elsie Mae Hunt** (born circa 1934–1935; died 1986, Campbellsville, Taylor County, Kentucky). His own birth and personal records are withheld as he is living. The family's local archive preserves two primary newspaper obituary clippings that anchor Arlin and Elsie's dates of death and community locations with calendar precision:
+The Ahnentafel No. 2 man is the son of **Arlin Cook** (born 24 August 1935, Adair County, Kentucky; died 15 December 1991, Columbia, Adair County, Kentucky) and **Elsie Mae Hunt** (born circa 1934–1935; died 1986, Campbellsville, Taylor County, Kentucky). His own birth and personal records are withheld as he is living. The family's local archive preserves two primary newspaper obituary clippings that anchor Arlin and Elsie's dates of death and community locations with calendar precision:
 
 1. **Arlin Cook's 1991 Obituary:** A clipping headed *"COLUMBIA — Arlin Cook, 56, died here Sunday. His wife, Shelia, survives. Funeral, 11 a.m. Tuesday, Grissom Funeral Home. Visitation after 2:30 p.m. Monday."*[^8] A birth on 24 August 1935 places Arlin at age fifty-six on **15 December 1991**, which fell on a **Sunday**, confirming the clipping's day-of-week and age statement. An earlier First-Pass draft that gave a different death date and certificate number is quarantined as an error.[^9]
 2. **Elsie Cook's 1986 Obituary:** A clipping headed *"CAMPBELLSVILLE — Elsie Cook, 51, died here Friday. Funeral, 2 p.m. Sunday, Parrott & Ramsey Funeral Home."*[^10] At age fifty-one, Elsie's Friday death accords with Friday, **28 February 1986**. An earlier First-Pass draft that placed her death in 2017 under a non-existent memorial is quarantined as an error.[^11]
 
-The Generation 2 → 3 link therefore rests on privately held family records together with these public obituaries, without material conflict.
+The Ahnentafel No. 2 → 4 link therefore rests on privately held family records together with these public obituaries, without material conflict.
 
-### Generation 3 → Generation 4: Arlin Cook (1935–1991) to Russell Cook (1916–1982)
+### Ahnentafel No. 4 → Ahnentafel No. 8: Arlin Cook (1935–1991) to Russell Cook (1916–1982)
 
 **Arlin Cook** is the son of **Russell Cook** (born 28 November 1916, Adair County, Kentucky; died 8 January 1982, Columbia, Adair County, Kentucky). Direct inspection of Russell Cook's original World War II Selective Service Registration Card (`Russell Cook WWII Draft Card .png`, D.S.S. Form 1) provides primary, self-reported proof of Russell's identity, birth date, birthplace, residence, and maternal household:[^13]
 
@@ -55,7 +55,7 @@ This single original federal record accomplishes two critical proofs. First, at 
 > **Segregated Methodological Note on Maternal Surname (*Sneed* vs. *Hunt*):**  
 > While Arlin Cook's patrilineal descent from Russell Cook is conclusively established across Social Security, vital index, and census records, a minor maternal surname discrepancy exists in the family's non-patrilineal holdings and should be noted transparently for future collateral work. Both the Social Security Numident and the 1935 Kentucky Birth Index record Arlin's mother as **Anna B. Sneed** (`Annie Sneed`), whereas a family tree image preserved in the local archive (`Freeman Hunt Profile Photo.jpg`, an oval porcelain gravestone portrait of an older couple) is associated in family notes with the **Hunt** surname.[^16] (Notably, Elsie Mae's maiden surname was *Hunt*, and a **John H. Sneed** served as one of the two witnesses at the 1911 marriage of Russell's parents in Adair County.[^17]) Reconciling whether *Sneed* and *Hunt* reflect a remarriage, step-parentage, or tree-label crossover on Anna Bell's maternal line requires pulling her marriage record to Russell Cook and her own birth/death records, without affecting the proven patrilineal Cook chain.
 
-### Generation 4 → Generation 5: Russell Cook (1916–1982) to George William Cook (1852–1935)
+### Ahnentafel No. 8 → Ahnentafel No. 16: Russell Cook (1916–1982) to George William Cook (1852–1935)
 
 **Russell Cook** is the son of **George William Cook** (born 26 February 1852, Adair County, Kentucky; died 16 July 1935, Columbia, Adair County, Kentucky) and **Emma Anna / Enna Janes** (1894–1980). Direct visual verification of two primary Adair County records, correlated with Russell's 1940 draft card and Find a Grave cemetery documentation, establishes this link beyond doubt:
 
@@ -74,9 +74,9 @@ This single original federal record accomplishes two critical proofs. First, at 
 
 Together, the 1911 first-marriage declaration, the 1935 death certificate, the 1940 draft card, and the collateral sibling records eliminate earlier First-Pass draft fabrications (which invented a `"12 Feb 1852 – 10 Feb 1935"` life span under `"File 2728"` and shifted James Robert Cook's dates to `"1913–1971"`).[^27]
 
-### Generation 5 → Generation 6 ("The Bridge"): George William Cook (1852–1935) to George W. Cook (c. 1813–by Sept 1873)
+### Ahnentafel No. 16 → Ahnentafel No. 32 ("The Bridge"): George William Cook (1852–1935) to George W. Cook (c. 1813–by Sept 1873)
 
-**George William Cook** is the son of **George W. Cook** (born circa 1813 in Pittsylvania County, Virginia; died by September 1873 in Adair County, Kentucky) and **Eliza E. Cole** (born 8 May 1828; died December 1905, Adair County, Kentucky). Because the 1935 death certificate named his father only as `"George Cook"` and his mother only as `"Cole"`, bridging Generation 5 to Generation 6 rests on a tight convergence of original Adair County deed and probate records, federal census schedules, and collateral family records.
+**George William Cook** is the son of **George W. Cook** (born circa 1813 in Pittsylvania County, Virginia; died by September 1873 in Adair County, Kentucky) and **Eliza E. Cole** (born 8 May 1828; died December 1905, Adair County, Kentucky). Because the 1935 death certificate named his father only as `"George Cook"` and his mother only as `"Cole"`, bridging Ahnentafel No. 16 to Ahnentafel No. 32 rests on a tight convergence of original Adair County deed and probate records, federal census schedules, and collateral family records.
 
 #### 1. Direct Proof from Original Adair County Courthouse Scans
 
@@ -113,9 +113,9 @@ Two verbatim KYGenWeb federal census transcriptions for Adair County place Georg
   - `MARTHA E.`, age 3, F, W, born `KY`
 - **Find a Grave & Prior Project Citations:** Find a Grave memorials in Cook Cemetery, Columbia, document **George Washington Cook Sr.** (`#121437107`, 1813–1873), **Eliza Cole Cook** (`#121437185`, 8 May 1828 – Dec 1905), and sons **John David Cook** (`#90897166`, 8 January 1848, Cumberland County – 5 October 1922, Dallas, Texas) and **George William Cook** (`#96831073`, 26 February 1852 – 16 July 1935).[^34] Prior project notes additionally cite the 1850 Cumberland County census (George W. Cook age 37, born VA, with son Thomas age 5, born KY), the 1900 Adair County census (George W. Cook, born February 1852, single, in widowed mother Eliza's household, reporting father born VA), Adair `DB T:464–465` (19 June 1866 purchase of 167¾ acres on Russell's Creek for $3,200—matching the $3,200 real estate valuation in 1870), a September 1873 deed referring to `"George Cook's heirs"`, and Adair `DB X:115` (30 May 1874, styling `Thomas H. Cook` `"son & heir of Geo. Cook decd"` and `Eliza E. Cook` `"widow of Geo. Cook decd"`).[^35] (As noted in the Second-Pass Audit, scans of `DB T:464–465`, `DB X:115`, the 1873 deed, and the 1850/1900 census sheets remain uninspected locally and should be archived alongside the verified 1877 deed and 1900/1906 will.)
 
-#### 3. Collateral Corroboration Tying George W. Cook (Gen 6) to Pittsylvania County, Virginia
+#### 3. Collateral Corroboration Tying George W. Cook (Ahn. 32) to Pittsylvania County, Virginia
 
-Crucially, the Adair County records of George W. Cook's brothers **James Cook** (born circa 1804, Pittsylvania County, Virginia) and **Henry Cook** (born circa 1810, Virginia) interlock with George W.'s household and establish the exact bridge to Generation 7 in Pittsylvania County, Virginia (detailed by `@evidence-pittsylvania`):
+Crucially, the Adair County records of George W. Cook's brothers **James Cook** (born circa 1804, Pittsylvania County, Virginia) and **Henry Cook** (born circa 1810, Virginia) interlock with George W.'s household and establish the exact bridge to Ahnentafel No. 64 in Pittsylvania County, Virginia (detailed by `@evidence-pittsylvania`):
 
 1. **1860 Adair Census Sibling Birthplaces:** In the same District 1 enumeration of Adair County, **`COOKE JAMES`** (age 56, born **`PITTSYLVANIA VA`**, dwelling 312, p. 138 [orig. 46]) lives with `COOKE SUSANNAH` (56, `PITTSYLVANIA VA`), `CURRY GEORGE` (17, `CUMBERLAND KY`), `CURRY SUSANNAH` (9, `CUMBERLAND KY`), and `ROSS REBECCA` (21, `CUMBERLAND KY`), while **`COOK HENRY`** (age 50, born **`VIRGINIA`**, dwelling 702, p. 197 [orig. 105]) lives nearby with `MARIAH` (45, `ADAIR KY`) and `NANCY` (20, `CUMBERLAND KY`).[^36]
 2. **1870 Inter-Household Kinship:** By 1870 (`c70_1870adairpart26.txt`, Leatherwood District, P.O. Breedings, p. 101A [orig. 11], dwelling 89), `COOK JAMES` (age 66, `VIRGINIA`) and `SUSANA` (66, `VA`) have George W. Cook's missing twenty-one-year-old son **`JOHN D.` (`21 M W KY FARMER`)**, with `SARAH` (21) and infant `LAURA` (2/12), living directly in James's household—and next door at dwelling 87 resides `COOK GEORGE` (`30 M W VA`, with Louisa 30 VA). Furthermore, George W. Cook named his own daughter `LYDIA A.` (age 8 in 1870), echoing James Cook's Virginia-born daughter `Lydia A.` (age 19 in the 1850 Adair census, dw. 231).[^37]
@@ -125,7 +125,7 @@ Crucially, the Adair County records of George W. Cook's brothers **James Cook** 
 
 ## Methodological Analysis of Public-Archive Traps Overcome
 
-Genealogical research across twentieth-century vital indexes and nineteenth-century Kentucky county records exposes recurring archival traps that frequently derail automated trees and uncritical transcriptions. Five specific hazards were encountered and resolved across Generations 1–6:
+Genealogical research across twentieth-century vital indexes and nineteenth-century Kentucky county records exposes recurring archival traps that frequently derail automated trees and uncritical transcriptions. Five specific hazards were encountered and resolved across Ahnentafel Nos. 1–32:
 
 | Archival Trap / Error | Source Where Trap Appears | Verified Documentary Reality | Methodological Resolution (GPS Element 4) |
 |---|---|---|---|
@@ -139,33 +139,33 @@ Genealogical research across twentieth-century vital indexes and nineteenth-cent
 
 ## Recommended Documentary Image Plates for Final Publication (`@pdf-compiler`)
 
-The following verified primary scans from Generations 1–6 are recommended for cropped, high-contrast documentary plates in the final compiled paper:
+The following verified primary scans from Ahnentafel Nos. 1–32 are recommended for cropped, high-contrast documentary plates in the final compiled paper:
 
-1. **Plate 1 — Twentieth-Century Obituary Pair (Generations 2–3):**  
+1. **Plate 1 — Twentieth-Century Obituary Pair (Ahnentafel Nos. 2–4):**  
    - *Files:* (local scan paths withheld; see evidence index)
    - *Crop/Presentation:* Side-by-side full clippings at crisp print DPI.  
    - *Caption focus:* Primary newspaper clippings confirming Arlin Cook's Sunday death (`15 Dec 1991`, age 56) in Columbia and Elsie Cook's Friday death (`28 Feb 1986`, age 51) in Campbellsville, refuting earlier fabricated dates.
-2. **Plate 2 — WWII Draft Registration Card of Russell Cook (Generation 4):**  
+2. **Plate 2 — WWII Draft Registration Card of Russell Cook (Ahnentafel No. 8):**  
    - *File:* (local scan paths withheld; see evidence index)
    - *Crop/Presentation:* Tight border crop around the D.S.S. Form 1 card (excluding white scanner margins).  
    - *Caption focus:* Self-reported birth date (`Nov. 28, 1916`, Adair Co., KY), `Goff's Furniture Store` employment, and next of kin `Mrs. Anna Cook` (`Mother`), proving Russell's exact DOB and maternal household.
-3. **Plate 3 — 1911 Adair County Marriage License & Certificate (Generations 4–5):**  
+3. **Plate 3 — 1911 Adair County Marriage License & Certificate (Ahnentafel Nos. 8–16):**  
    - *File:* (local scan paths withheld; see evidence index)
    - *Crop/Presentation:* Right-hand page (`p. 491`, or dual-panel showing p. 490 bond + p. 491 license/certificate) with enhanced contrast.  
    - *Caption focus:* Groom `George W. Cook`, age `58`, **`1st` marriage**, marrying `Enna` / `Emma Janes` (age `17`) on `27 Sept 1911` before `John H. Sneed` and `Maggie Richards`.
-4. **Plate 4 — 1935 Kentucky Death Certificate #18658 (Generation 5):**  
+4. **Plate 4 — 1935 Kentucky Death Certificate #18658 (Ahnentafel No. 16):**  
    - *File:* (local scan paths withheld; see evidence index)
    - *Crop/Presentation:* Cropped tightly to the printed form frame (`items 1–24`), rotated/leveled cleanly so `George Cook` (`Ky`), maiden name `Cole`, `Mrs. G. W. Cook`, and `Intestinal tuberculosis` are crisp and legible.  
    - *Caption focus:* Illustrates both primary vital data (`b. 26 Feb 1852`, `d. 16 Jul 1935`) and the GPS Element 4 hearsay birthplace (`Ky`) and Ancestry-index spouse/mother trap (`item 15`).
-5. **Plate 5 — 1877 Adair County Heirship Deed (Generation 5 → 6 Bridge):**  
+5. **Plate 5 — 1877 Adair County Heirship Deed (Ahnentafel No. 16 → 32 Bridge):**  
    - *File:* (local scan paths withheld; see evidence index)
    - *Crop/Presentation:* High-DPI crop of the lower-right panel (`Deed Book Z, p. 195`, including the top-right `195` folio numeral in an inset or full-column strip) so `"19th day of February 1877"`, `"owned by my father George Cook at the time of his death Containing 142 Acres"`, `"2/6 or 1/3"`, and signature `"George W. Cook"` read clearly.  
    - *Caption focus:* The cornerstone legal bridge from George W. Cook (1852–1935) to his deceased father George W. Cook (c. 1813–1873), paired with a note contrasting the pp. 252–255 microfilm offset trap.
-6. **Plate 6 — Will & Probate of Eliza E. Cook (1900 / 1906) (Generation 5 → 6 Bridge):**  
+6. **Plate 6 — Will & Probate of Eliza E. Cook (1900 / 1906) (Ahnentafel No. 16 → 32 Bridge):**  
    - *Files:* (local scan paths withheld; see evidence index)
    - *Crop/Presentation:* Two-panel composite showing the complete will text (`p. 133`) and the 1 January 1906 probate entry (`p. 134`).  
    - *Caption focus:* Exposes prior secondary errors by displaying `"Thomas H. Cook and John D. Cook"`, `"George W. Cook"`, and `"8th day of October 1900"` directly in the clerk's hand.
-7. **Plate 7 — Will of Uncle James Cook (1890 / 1893) (Collateral Gen 6 Corroboration):**  
+7. **Plate 7 — Will of Uncle James Cook (1890 / 1893) (Collateral Ahn. 32 Corroboration):**  
    - *File:* (local scan paths withheld; see evidence index)
    - *Crop/Presentation:* Right-hand page (`Will Book M, p. 7`) cropped cleanly around margins.  
    - *Caption focus:* James Cook (b. c. 1804, Pittsylvania Co., VA) naming wife `Susanah` and nephew/executor `George W. Curry` (`18 Oct 1890` / `1 May 1893`), tying James's 1860 Adair census household to the Pittsylvania–Adair sibling network.
@@ -177,19 +177,19 @@ The following verified primary scans from Generations 1–6 are recommended for 
 [^1]: Board for Certification of Genealogists, *Genealogy Standards*, 2nd ed. (Nashville: Turner Publishing, 2019), 1–3; Elizabeth Shown Mills, *Evidence Explained: Citing History Sources from Artifacts to Cyberspace*, 3rd ed. rev. (Baltimore: Genealogical Publishing Co., 2017), ch. 1–2.
 [^2]: Working benchmark paper: `the 25 November 2026 working paper (quarantined; removed from this repository)` (25 November 2026); audit report: `Second_Pass_Peer_Review_Audit_Cook_Lineage.md` (November 2026), workspace research archive.
 [^3]: Quarantined earlier draft: `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, workspace research archive; exposed in `Second_Pass_Peer_Review_Audit_Cook_Lineage.md`, "First-Pass Fabrication & Contradiction Ledger."
-[^4]: Privately held records for the living Generation 1 and Generation 2 persons; not published.
+[^4]: Privately held records for the living Ahnentafel No. 1 and Ahnentafel No. 2 persons; not published.
 [^5]: `the 25 November 2026 working paper (quarantined; removed from this repository)`, sec. 1–2, nn. 3, 5.
 [^6]: Kentucky National Guard, *The Kentucky National Guard in the Persian Gulf War 1990–1991*, pp. 92, 99 (service record for a living person; citation withheld).
-[^7]: Obituary of a deceased Generation 2 sibling (2025), citation withheld.
+[^7]: Obituary of a deceased Ahnentafel No. 2 sibling (2025), citation withheld.
 [^8]: Obituary of Arlin Cook, unidentified Adair County/Columbia, Kentucky newspaper clipping, digital image `Arlin Cook Obituary.jpg`, Cook Family Tree archive; 15 December 1991 verified as Sunday, matching age 56 from 24 August 1935 birth.
-[^9]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Gen 2–3) and n. 6 (13 March 1991 fell on a Wednesday).
+[^9]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Ahn. 2–4) and n. 6 (13 March 1991 fell on a Wednesday).
 [^10]: Obituary of Elsie Cook, unidentified Campbellsville, Kentucky newspaper clipping, digital image `Elsie Cook Obituary.jpg`, Cook Family Tree archive.
-[^11]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Gen 2) and n. 6 (27 February 2017 fell on a Monday).
+[^11]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Ahn. 2) and n. 6 (27 February 2017 fell on a Monday).
 [^12]: `the 25 November 2026 working paper (quarantined; removed from this repository)`, sec. 2 and n. 4 (uninspected full obituary text of Elsie Cook); collateral yearbook image (collateral image withheld), Cook Family Tree archive.
 [^13]: U.S. Selective Service System, Registration Card (D.S.S. Form 1) for Russell Cook, Serial No. 1836, Order No. 1578, Adair County, Kentucky, DOB 28 November 1916, age 23, next of kin `Mrs. Anna Cook` (`Mother`), employer `Goff's Furniture Store`; digital image `Russell Cook WWII Draft Card .png`, Cook Family Tree archive.
-[^14]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Gen 4, falsely claiming birth `"10 May 1916"` to `Anna B. Sneed`).
+[^14]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Ahn. 8, falsely claiming birth `"10 May 1916"` to `Anna B. Sneed`).
 [^15]: Citations from `the 25 November 2026 working paper (quarantined; removed from this repository)`, sec. 3, nn. 6–10: U.S. Social Security Administration Numident record for Arlin Cook (father `Russel Cook`, mother `Anna B. Sneed`); "Kentucky, Vital Record Indexes, 1911–1999," entry for `"Harlin Cook"` (24 August 1935, Adair County, mother `Annie Sneed`); 1940 U.S. Census, Adair Co., KY, Dist. 7 (Columbia), household of Anna Cook; and 1950 U.S. Census, Adair Co., KY, Dist. 7 (Columbia), household of Russell Cook (underlying images/extracts not in local file cache).
-[^16]: `Second_Pass_Peer_Review_Audit_Cook_Lineage.md`, sec. 3.1 (Gen 3 → 4 flag), noting `Freeman Hunt Profile Photo.jpg`, Cook Family Tree archive.
+[^16]: `Second_Pass_Peer_Review_Audit_Cook_Lineage.md`, sec. 3.1 (Ahn. 4 → 8 flag), noting `Freeman Hunt Profile Photo.jpg`, Cook Family Tree archive.
 [^17]: Adair County, Kentucky, Marriage Vol. 22:491, certificate of George W. Cook and Enna/Emma Janes, 27 September 1911, naming witness `John H. Sneed`; digital image `Adair_1911_Marriage_Cook_Janes.png`.
 [^18]: Adair County, Kentucky, Marriage Bond and License Book, Vol. 22:490, George W. Cook and `Enna Janes`, bond dated 26 September 1911, surety `J. T. Barbee` (signed `J. T. Barbee Jr`), attested by Clerk `Walker Bryant` by `L. O. Taylor`, D.C.; County Clerk's Office, Columbia; digital image `Adair_1911_Marriage_Cook_Janes.png`.
 [^19]: Ibid., Vol. 22:491, marriage license return for `George W. Cook` (age `58`, `1st` marriage, Farmer, b. `Adair Co.`) and `Enna Janes` (age `17 yrs`, `1st` marriage, b. `Adair County`, father/mother `Wesley Janes`, `Adair Co.`, written consent).
@@ -200,7 +200,7 @@ The following verified primary scans from Generations 1–6 are recommended for 
 [^24]: `Russell Cook WWII Draft Card .png`, item 7 (`Mrs. Anna Cook`, `Mother`).
 [^25]: *Find a Grave*, database and images, memorial `#96831073`, George William Cook (26 February 1852 – 16 July 1935), Cook Cemetery, Columbia, Adair County, Kentucky, archived locally in `ky_files_digest.txt` (`george_william-cook.html`).
 [^26]: `the 25 November 2026 working paper (quarantined; removed from this repository)`, sec. 4, nn. 12–15 (citing 1916 KY Birth Index [`Anna Jeans`], 1920 and 1930 U.S. Censuses of Adair Co., KY, July 1949 *Shelbyville News* obituary of James R. Cook, and 7 July 1949 Indiana death certificate of James Robert Cook; uninspected directly).
-[^27]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Gen 4–5) and nn. 15, 22.
+[^27]: Refuting `Cook_Lineage_Scholarly_Proof_Paper.pdf.txt`, sec. 3 (Ahn. 8–16) and nn. 15, 22.
 [^28]: Adair County, Kentucky, Deed Book Z:195, George W. Cook to `Thos. H. Cook`, 19 February 1877, $356 for two undivided shares (`2/6 or 1/3`) of 142 acres on Russell's Creek; County Clerk's Office, Columbia; digital image `Adair_DBZ_p194-195_EXACT.png` (also archived as `008574584_00110.jpg`). Contrasting microfilm frame-offset error in `Adair_DBZ_1877deed_start.png` (actually pp. 252–253) and `Adair_DBZ_p194-195.png` (actually pp. 254–255).
 [^29]: Adair County, Kentucky, Will Book M:133–134, will of Eliza E. Cook, dated 8 October 1900, proved 1 January 1906; County Clerk's Office, Columbia; digital images `Adair_WBM_p132-133start.png` (also `004818721_00430.jpg`, showing p. 133) and `Adair_WBM_p133.png` (duplicate of `Adair_WBM_p134.png`, showing p. 134).
 [^30]: *Find a Grave*, memorial `#121437185`, Eliza Cole Cook (8 May 1828 – December 1905), Cook Cemetery, Columbia, Adair County, Kentucky, quoting *Adair County News* obituary, archived in `ky_files_digest.txt` (`eliza-cook.html`).

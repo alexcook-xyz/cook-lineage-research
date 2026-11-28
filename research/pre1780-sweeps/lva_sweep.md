@@ -184,7 +184,7 @@ All pre-1750 patents in `Prince George`, `Charles City` (including `Charles Coun
 
 ### 4.2 High-Priority Findings from Direct Inspection of Scanned Chancery Case Files
 
-1. **ZERO Suits Naming George Cook (Generation 9) or Harris's Creek Land:**
+1. **ZERO Suits Naming George Cook (Ahnentafel No. 256) or Harris's Creek Land:**
    - **No** chancery suit in Prince Edward, Amelia, Cumberland, Charlotte, Lunenburg, Halifax, Henrico, Chesterfield, Surry, or Isle of Wight names `George Cook` / `George Cooke` as plaintiff, defendant, or testator/decedent (1730–1859).
    - The **only** `Cook` + `Guill*` overlap (`037-1801-012`, Charlotte Co.) was inspected directly and **disambiguated**: it is **not** a Harris's Creek land or Alexander Guill matter (see #2 below).
    - The **only** `Prince Edward` suit indexing both `Cook` and `Harris` (`147-1834-008`) was inspected directly: `Abraham Cook` appears solely as one of several garnishees/debtors to `John E. Sharp` in `Samuel Wright, Admr. of Gabriel Wright vs. John E. Sharp` (`147_1834_008_0002.pdf`).
@@ -367,7 +367,7 @@ All pre-1750 patents in `Prince George`, `Charles City` (including `Charles Coun
 
 ---
 
-## 6. Synthesis & Negative Evidence Summary for Generation 9 (George Cook, 1734–1785)
+## 6. Synthesis & Negative Evidence Summary for Ahnentafel No. 256 (George Cook, 1734–1785)
 
 1. **George Cook's 3 Nov 1750 Amelia (Prince Edward) Patent (`Patents 29:316–317`)** is confirmed verbatim to be a **40-shilling treasury-right patent** (not headrights) for **400 acres on the head branches of Harris's Creek**, bounded solely by **Charles Hudson's Line** (`Patents 18:44–45`, `E 41° N`) on the north/northwest and **Thomas Williamson's Line** (`Patents 28:212–213`) on the east/southeast.
 2. **Separation of Contemporaneous George Cooks in LVA Records:**

@@ -6,19 +6,19 @@ Every file inside `sources/` is an original courthouse scan, state vital certifi
 
 ## Folder Directory
 
-### 1. [`ky-modern/`](ky-modern/) — Modern Kentucky Records (Generations 1–5)
+### 1. [`ky-modern/`](ky-modern/) — Modern Kentucky Records (Ahnentafel Nos. 1–16)
 - `Arlin Cook Obituary.jpg` — *Columbia News-Statesman* (Dec 1991), Sunday 15 Dec 1991 death, age 56.
 - `Elsie Cook Obituary.jpg` — *Campbellsville News-Journal* (Feb 1986), Friday 28 Feb 1986 death, age 51.
 - `Russell Cook WWII Draft Card .png` — Selective Service D.S.S. Form 1 (Oct 1940), DOB `Nov. 28, 1916`, mother `Mrs. Anna Cook`.
 - `Adair_1911_Marriage_Cook_Janes.png` — Adair County Marriage Book Vol. 22:490–491 (26–27 Sep 1911), George W. Cook (age 58, 1st marriage) to Enna Janes (age 17).
 - `Adair_1935_DeathCert_18658.png` — KY Death Certificate #18658 (16 Jul 1935), George William Cook, b. 26 Feb 1852.
 
-### 2. [`ky-adair/`](ky-adair/) — Adair County, Kentucky Courthouse (Generations 5–6)
+### 2. [`ky-adair/`](ky-adair/) — Adair County, Kentucky Courthouse (Ahnentafel Nos. 16–32)
 - `Adair_DBZ_p194-195_EXACT.png` — Deed Book Z:195 (19 Feb 1877), George W. Cook to Thos. H. Cook, 2/6 (`1/3`) share of father George Cook's 142 acres on Russell's Creek.
 - `Adair_WBM_p133.png` & `Adair_WBM_p134.png` — Will Book M:133–134, will of Eliza E. Cook (dated 8 Oct 1900, proved 1 Jan 1906) naming Thomas H., John D., and George W. Cook.
 - `Adair_WBM_p7.png` — Will Book M:7, will of uncle James Cook (18 Oct 1890 / 1 May 1893).
 
-### 3. [`va-pittsylvania/`](va-pittsylvania/) — Pittsylvania County, Virginia (Generations 6–8)
+### 3. [`va-pittsylvania/`](va-pittsylvania/) — Pittsylvania County, Virginia (Ahnentafel Nos. 32–128)
 - `Pittsylvania_DB33_p101.png` — Deed Book 33:101 (15 Oct / 21 Nov 1831), widow Catharine Cook and children conveying 277 acres to James Nance; minor sons Henry and George did not sign.
 - `Pittsylvania_DB39_p242.png` — Deed Book 39:242 (2 Nov 1836), Power of Attorney from adult brothers George and Henry Cook of Cumberland County, KY, to brother James Cook of Adair County, KY.
 - `Pittsylvania_DB39_p256-257.png` — Deed Book 39:256–257 (10 Nov / 19 Dec 1836), deed confirming George and Henry were infants when the 1831 deed was made.
@@ -27,7 +27,7 @@ Every file inside `sources/` is an original courthouse scan, state vital certifi
 - `george-cook-jr-deed-clark-1812-db18-p68.jpg` — Deed Book 18:68 (1810/11, proved 17 Aug 1812), George & Ruth Cook to John Clark, witnessed by a second George Cook.
 - `Pittsylvania_AC7_GeorgeCook_Inventory_pp276-277.png` & `Pittsylvania_AC_Index_Cook.png` — Accounts Current Book 7:210–211 (27 Mar / 19 May 1823), estate inventory of a distinct George Cook returned by Richard B. Cook.
 
-### 4. [`va-colonial-lva/`](va-colonial-lva/) — Colonial & Piedmont Virginia (Pre-1780 & Generation 9)
+### 4. [`va-colonial-lva/`](va-colonial-lva/) — Colonial & Piedmont Virginia (Pre-1780 & Ahnentafel No. 256)
 - **Spotsylvania Co. (`1742–1748`):**
   - `Spotsylvania_OB_p166-167_1742.jpg` — Order Book (4 May 1742), Stubblefield & Sartin deeds acknowledged to George Cook.
   - `Spotsylvania_OB_p236-237_1743.jpg` — Order Book (6 Sep 1743), **George Cook and Sarah his wife** acknowledge sale to Henry Lewis.

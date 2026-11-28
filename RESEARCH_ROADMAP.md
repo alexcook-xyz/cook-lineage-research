@@ -2,7 +2,7 @@
 
 Tracking epic: [#32](https://github.com/alexcook-xyz/cook-lineage-research/issues/32). Phases map to milestones M1–M5.
 
-This roadmap sets out the archival and methodological steps required to complete, verify, and document every link in the patrilineal ancestry of the living subject (Generation 1) back to the immigrant ancestor who arrived in British North America.
+This roadmap sets out the archival and methodological steps required to complete, verify, and document every link in the patrilineal ancestry of the living subject (Ahnentafel No. 1) back to the immigrant ancestor who arrived in British North America.
 
 Every generational argument follows the **Genealogical Proof Standard (GPS)**:
 1. Reasonably exhaustive research across all extant public and church jurisdictions.
@@ -13,14 +13,14 @@ Every generational argument follows the **Genealogical Proof Standard (GPS)**:
 
 ---
 
-## Phase 1 — M1: Gen 1–6 Profiles & Links to GPS Standard (Links 1→2 … 5→6)
+## Phase 1 — M1: Ahn. 1–32 Profiles & Links to GPS Standard (Links 1→2 … 5→6)
 **Goal:** Solidify every collateral, census, and vital record between Adair/Taylor Counties, Kentucky, and the 1836 migration out of Virginia.
 
-- [x] Prove Gen 1 → 2 (living persons; evidence held privately, not published).
-- [x] Prove Gen 2 → 3: Gen 2 (living) to Arlin Cook (1991 Columbia obit, 1986 Campbellsville obit, family archive).
-- [x] Prove Gen 3 → 4: Arlin Cook to Russell Cook (1991 obit, SSA Numident `Russel Cook` / `Anna B. Sneed`, 1935 Birth Index `Harlin Cook`, 1940 & 1950 censuses).
-- [x] Prove Gen 4 → 5: Russell Cook to George William Cook (WWII Draft Card naming mother `Mrs. Anna Cook`, 1911 Adair Marriage Vol. 22:490–491, 1935 KY Death Cert #18658, FAG #96831073).
-- [x] Prove Gen 5 → 6: George William Cook to George W. Cook (1877 Adair `DB Z:195` 2/6 heirship deed for 142 acres on Russell's Creek, Eliza E. Cook 1900/1906 will `WB M:133–134`, 1860 & 1870 censuses).
+- [x] Prove Ahn. 1 → 2 (living persons; evidence held privately, not published).
+- [x] Prove Ahn. 2 → 4: Ahn. 2 (living) to Arlin Cook (1991 Columbia obit, 1986 Campbellsville obit, family archive).
+- [x] Prove Ahn. 4 → 8: Arlin Cook to Russell Cook (1991 obit, SSA Numident `Russel Cook` / `Anna B. Sneed`, 1935 Birth Index `Harlin Cook`, 1940 & 1950 censuses).
+- [x] Prove Ahn. 8 → 16: Russell Cook to George William Cook (WWII Draft Card naming mother `Mrs. Anna Cook`, 1911 Adair Marriage Vol. 22:490–491, 1935 KY Death Cert #18658, FAG #96831073).
+- [x] Prove Ahn. 16 → 32: George William Cook to George W. Cook (1877 Adair `DB Z:195` 2/6 heirship deed for 142 acres on Russell's Creek, Eliza E. Cook 1900/1906 will `WB M:133–134`, 1860 & 1870 censuses).
 - [ ] **Task 1.1:** Retrieve certified microfilm copy of Russell Cook × Anna Bell Sneed marriage certificate (c. 1934, Adair/Taylor/Green Co., KY) to reconcile maternal surname indexing (*Sneed* vs. *Hunt*).
 - [ ] **Task 1.2:** Inspect 1880, 1900, 1910, 1920, 1930, 1940, and 1950 Adair County Federal Census schedules in full household context for all collateral descendants of George W. Cook and Eliza E. Cole.
 - [ ] **Task 1.3:** Trace George W. Cook and brother Henry Cook in Cumberland County, Kentucky tax lists (1833–1845) and deed books before George W.'s settlement on Russell's Creek in Adair County.
@@ -30,7 +30,7 @@ Every generational argument follows the **Genealogical Proof Standard (GPS)**:
 ## Phase 2 — M2: Prove Links 6→7 and 7→8 (George B → George Sr.)
 **Goal:** Prove or disprove whether George Cook ("George B," d. 1831) was the son of George Cook Sr. ("the Testator," d. 1835).
 
-- [x] Prove Gen 6 → 7: George W. Cook of Adair Co., KY to George Cook ("George B") of Pittsylvania Co., VA via `DB 33:101` (1831), `DB 39:242` (1836 POA), and `DB 39:256–257` (1836 deed reciting infancy in 1831).
+- [x] Prove Ahn. 32 → 64: George W. Cook of Adair Co., KY to George Cook ("George B") of Pittsylvania Co., VA via `DB 33:101` (1831), `DB 39:242` (1836 POA), and `DB 39:256–257` (1836 deed reciting infancy in 1831).
 - [ ] **Task 2.1 (P0 In-Person Pull):** Inspect Pittsylvania County Will Book 1, pages 293–294 at Library of Virginia or a FamilySearch Center (Film #007642302) to read the full text of George Cook Sr.'s will (proved 21 Sep 1835). Determine whether George B or his orphaned children (George W., Henry, etc.) are named.
 - [ ] **Task 2.2 (WKU In-Person Check):** Search print volume *Marriages of Pittsylvania County, Virginia, 1806–1830* (Kathleen Booth Williams, 1980) at Western Kentucky University Special Collections (Bowling Green, KY) for George Cook × Catharine.
 - [ ] **Task 2.3:** Inspect Pittsylvania County Mixed Probate Books 3 and 7, and Accounts Current Book 3, page 264 (1804 division of Elijah Cook) to reconstruct probate distributions and estate accounts.

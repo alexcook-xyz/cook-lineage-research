@@ -1,8 +1,8 @@
-# Generation 3: Arlin Cook (1935–1991)
+# Ahnentafel No. 4: Arlin Cook (1935–1991)
 
-- **Lineage Position:** Paternal Grandfather / Generation 3
+- **Lineage Position:** Paternal Grandfather / Ahnentafel No. 4
 - **Lineage Proof Status:** **Proven**
-- **Direct Father:** [Russell Cook (1916–1982)](gen-04-russell-cook.md)
+- **Direct Father:** [Russell Cook (1916–1982)](ahn-008-russell-cook.md)
 - **Mother:** Anna Bell Sneed (or Hunt)
 - **Spouses:** 1) Elsie Mae Hunt (c. 1934/35 – 1986); 2) Shelia (surviving 1991)
 
@@ -12,7 +12,7 @@
 
 **Arlin Cook** (24 August 1935 – 15 December 1991) was a lifelong resident of South-Central Kentucky, living between Adair and Taylor counties during a period of significant post-Depression and post-war rural transition. Born near Columbia in Adair County to Russell Cook and Anna Bell Sneed, he was raised within the extended Cook agrarian network established along Russell's Creek in the nineteenth century. 
 
-In early adulthood, Cook established his family in the neighboring manufacturing and trading hub of Campbellsville in Taylor County, where he married Elsie Mae Hunt. Together they raised three sons. Names of the living sons are withheld; see the Generation 2 profile. 
+In early adulthood, Cook established his family in the neighboring manufacturing and trading hub of Campbellsville in Taylor County, where he married Elsie Mae Hunt. Together they raised three sons. Names of the living sons are withheld; see the Ahnentafel No. 2 profile. 
 
 ---
 

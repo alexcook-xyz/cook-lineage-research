@@ -1,6 +1,6 @@
 # Cook Lineage Research Project Wiki
 
-Welcome to the internal research wiki for the **Cook Patrilineal Lineage Research Project**. This wiki documents the verified patrilineal descent of the living subject (Generation 1) back across the Appalachian frontier into colonial Virginia and onward to immigrant arrival.
+Welcome to the internal research wiki for the **Cook Patrilineal Lineage Research Project**. This wiki documents the verified patrilineal descent of the living subject (Ahnentafel No. 1) back across the Appalachian frontier into colonial Virginia and onward to immigrant arrival.
 
 ---
 
@@ -17,16 +17,16 @@ Welcome to the internal research wiki for the **Cook Patrilineal Lineage Researc
 
 ## 2. Generational Profiles (People)
 
-- [Generation 1: Living subject (details withheld)](../people/gen-01-living-subject.md) — *Proven (99–100%)*
-- [Generation 2: Living line member (details withheld)](../people/gen-02-living-line-member.md) — *Proven (99–100%)*
-- [Generation 3: Arlin Cook (1935–1991)](../people/gen-03-arlin-cook.md) — *Proven (99–100%)*
-- [Generation 4: Russell Cook (1916–1982)](../people/gen-04-russell-cook.md) — *Proven (99–100%)*
-- [Generation 5: George William Cook (1852–1935)](../people/gen-05-george-william-cook.md) — *Proven (99–100%)*
-- [Generation 6: George W. Cook (c. 1813–1873)](../people/gen-06-george-w-cook.md) — *Proven (99–100%)*
-- [Generation 7: George Cook ("George B," d. 1831)](../people/gen-07-george-cook-b.md) — *Proven (99–100%)*
-- [Generation 8: George Cook Sr. ("the Testator," d. 1835)](../people/gen-08-george-cook-sr.md) — *Working Hypothesis (~75–80%)*
-- [Generation 9: George Cook (Amelia & Prince Edward, 1750–1771)](../people/gen-09-colonial-piedmont-ancestor.md) — *Proven Profile (99–100%) | Direct Lineage Link Hypothesis (~45–55%)*
-- [Generation 10+: Transatlantic Immigrant Ancestor](../people/gen-10-immigrant-ancestor.md) — *Unidentified*
+- [Ahnentafel No. 1: Living subject (details withheld)](../people/ahn-001-living-subject.md) — *Proven (99–100%)*
+- [Ahnentafel No. 2: Living line member (details withheld)](../people/ahn-002-living-line-member.md) — *Proven (99–100%)*
+- [Ahnentafel No. 4: Arlin Cook (1935–1991)](../people/ahn-004-arlin-cook.md) — *Proven (99–100%)*
+- [Ahnentafel No. 8: Russell Cook (1916–1982)](../people/ahn-008-russell-cook.md) — *Proven (99–100%)*
+- [Ahnentafel No. 16: George William Cook (1852–1935)](../people/ahn-016-george-william-cook.md) — *Proven (99–100%)*
+- [Ahnentafel No. 32: George W. Cook (c. 1813–1873)](../people/ahn-032-george-w-cook.md) — *Proven (99–100%)*
+- [Ahnentafel No. 64: George Cook ("George B," d. 1831)](../people/ahn-064-george-cook-b.md) — *Proven (99–100%)*
+- [Ahnentafel No. 128: George Cook Sr. ("the Testator," d. 1835)](../people/ahn-128-george-cook-sr.md) — *Working Hypothesis (~75–80%)*
+- [Ahnentafel No. 256: George Cook (Amelia & Prince Edward, 1750–1771)](../people/ahn-256-colonial-piedmont-ancestor.md) — *Proven Profile (99–100%) | Direct Lineage Link Hypothesis (~45–55%)*
+- [Ahnentafel No. 512+: Transatlantic Immigrant Ancestor](../people/ahn-512-immigrant-ancestor.md) — *Unidentified*
 
 ---
 

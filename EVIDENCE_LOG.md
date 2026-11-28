@@ -4,35 +4,35 @@ This inventory details all primary and archival documents gathered, audited, and
 
 ---
 
-## 1. Modern Kentucky Records (Gen 1–5)
+## 1. Modern Kentucky Records (Ahn. 1–16)
 
 | Local Repository Path | Document Title & Citation | Date | Evidentiary Role & Subjects |
 |---|---|---|---|
-| `sources/ky-modern/Arlin Cook Obituary.jpg` | *Columbia News-Statesman*, Obituary of Arlin Cook | Dec 1991 | Proves Gen 3: death on Sunday, 15 Dec 1991, age 56, wife Shelia |
-| `sources/ky-modern/Elsie Cook Obituary.jpg` | *Campbellsville News-Journal*, Obituary of Elsie Cook | Feb 1986 | Proves Gen 3 maternal: death on Friday, 28 Feb 1986, age 51 |
-| `sources/ky-modern/Russell Cook WWII Draft Card .png` | Selective Service System, D.S.S. Form 1, Serial 1836, Order 1578 | Oct 1940 | Proves Gen 4: b. 28 Nov 1916 Adair Co. KY, mother Mrs. Anna Cook |
-| `sources/ky-modern/Adair_1911_Marriage_Cook_Janes.png` | Adair County Marriage Register, Vol. 22, pp. 490–491 | 26–27 Sep 1911 | Proves Gen 5: George W. Cook age 58, 1st marr., to Enna Janes age 17 |
-| `sources/ky-modern/Adair_1935_DeathCert_18658.png` | Kentucky Department of Health, Death Certificate #18658 | 16 Jul 1935 | Proves Gen 5: b. 26 Feb 1852, d. 16 Jul 1935, father George Cook |
+| `sources/ky-modern/Arlin Cook Obituary.jpg` | *Columbia News-Statesman*, Obituary of Arlin Cook | Dec 1991 | Proves Ahn. 4: death on Sunday, 15 Dec 1991, age 56, wife Shelia |
+| `sources/ky-modern/Elsie Cook Obituary.jpg` | *Campbellsville News-Journal*, Obituary of Elsie Cook | Feb 1986 | Proves Ahn. 4 maternal: death on Friday, 28 Feb 1986, age 51 |
+| `sources/ky-modern/Russell Cook WWII Draft Card .png` | Selective Service System, D.S.S. Form 1, Serial 1836, Order 1578 | Oct 1940 | Proves Ahn. 8: b. 28 Nov 1916 Adair Co. KY, mother Mrs. Anna Cook |
+| `sources/ky-modern/Adair_1911_Marriage_Cook_Janes.png` | Adair County Marriage Register, Vol. 22, pp. 490–491 | 26–27 Sep 1911 | Proves Ahn. 16: George W. Cook age 58, 1st marr., to Enna Janes age 17 |
+| `sources/ky-modern/Adair_1935_DeathCert_18658.png` | Kentucky Department of Health, Death Certificate #18658 | 16 Jul 1935 | Proves Ahn. 16: b. 26 Feb 1852, d. 16 Jul 1935, father George Cook |
 
 ---
 
-## 2. Adair County, Kentucky Courthouse Records (Gen 5–6)
+## 2. Adair County, Kentucky Courthouse Records (Ahn. 16–32)
 
 | Local Repository Path | Document Title & Citation | Date | Evidentiary Role & Subjects |
 |---|---|---|---|
-| `sources/ky-adair/Adair_DBZ_p194-195_EXACT.png` | Adair County Deed Book Z, p. 195 | 19 Feb 1877 | Proves Gen 6: George W. Cook to Thos. H. Cook, 2/6 share of 142 acres |
+| `sources/ky-adair/Adair_DBZ_p194-195_EXACT.png` | Adair County Deed Book Z, p. 195 | 19 Feb 1877 | Proves Ahn. 32: George W. Cook to Thos. H. Cook, 2/6 share of 142 acres |
 | `sources/ky-adair/Adair_WBM_p133.png` | Adair County Will Book M, p. 133 | 8 Oct 1900 | Will of Eliza E. Cook, naming sons Thomas H., John D., George W. |
 | `sources/ky-adair/Adair_WBM_p134.png` | Adair County Will Book M, p. 134 | 1 Jan 1906 | Probate order for Eliza E. Cook, certified by Clerk T. R. Stults |
-| `sources/ky-adair/Adair_WBM_p7.png` | Adair County Will Book M, p. 7 | 18 Oct 1890 | Will of James Cook (Gen 6 brother), proved 1 May 1893 |
+| `sources/ky-adair/Adair_WBM_p7.png` | Adair County Will Book M, p. 7 | 18 Oct 1890 | Will of James Cook (Ahn. 32 brother), proved 1 May 1893 |
 
 ---
 
-## 3. Pittsylvania County, Virginia Courthouse Records (Gen 6–8)
+## 3. Pittsylvania County, Virginia Courthouse Records (Ahn. 32–128)
 
 | Local Repository Path | Document Title & Citation | Date | Evidentiary Role & Subjects |
 |---|---|---|---|
-| `sources/va-pittsylvania/Pittsylvania_DB33_p101.png` | Pittsylvania County Deed Book 33, p. 101 | 15 Oct / 21 Nov 1831 | Proves Gen 7: Catharine Cook widow & heirs convey 277 acres to James Nance |
-| `sources/va-pittsylvania/Pittsylvania_DB39_p242.png` | Pittsylvania County Deed Book 39, p. 242 | 2 Nov 1836 | Proves Gen 6 → 7: George & Henry Cook of Cumberland Co. KY POA to brother James |
+| `sources/va-pittsylvania/Pittsylvania_DB33_p101.png` | Pittsylvania County Deed Book 33, p. 101 | 15 Oct / 21 Nov 1831 | Proves Ahn. 64: Catharine Cook widow & heirs convey 277 acres to James Nance |
+| `sources/va-pittsylvania/Pittsylvania_DB39_p242.png` | Pittsylvania County Deed Book 39, p. 242 | 2 Nov 1836 | Proves Ahn. 32 → 64: George & Henry Cook of Cumberland Co. KY POA to brother James |
 | `sources/va-pittsylvania/Pittsylvania_DB39_p256-257.png` | Pittsylvania County Deed Book 39, pp. 256–257 | 10 Nov / 19 Dec 1836 | Follow-up deed reciting George & Henry were infants when 1831 deed was executed |
 | `sources/va-pittsylvania/Pittsylvania_DB39_p319-320_EXACT.png` | Pittsylvania County Deed Book 39, pp. 319–320 | 27 / 29 Jan 1837 | Sheriff Thomas H. Wooding c.t.a. sale of 97 acres Sandy Creek under will of George Cook Sr. |
 | `sources/va-pittsylvania/Pittsylvania_DW11_p240.png` | Pittsylvania Deeds & Wills Book 11, p. 240 | 13 Nov / 21 Dec 1801 | Will of Samuell Pruett, naming Daughter Ruth Cook |

@@ -1,9 +1,9 @@
-# Generation 6: George W. Cook (c. 1813 – by Sep 1873)
+# Ahnentafel No. 32: George W. Cook (c. 1813 – by Sep 1873)
 
-- **Lineage Position:** 3rd Great-Grandfather / Generation 6 ("The Virginia Bridge")
+- **Lineage Position:** 3rd Great-Grandfather / Ahnentafel No. 32 ("The Virginia Bridge")
 - **Lineage Proof Status:** **Proven**
-- **Direct Father:** [George Cook ("George B," d. 1831)](gen-07-george-cook-b.md)
-- **Mother:** Catharine (maiden name under investigation; Gen 6 maternity unassigned)
+- **Direct Father:** [George Cook ("George B," d. 1831)](ahn-064-george-cook-b.md)
+- **Mother:** Catharine (maiden name under investigation; Ahn. 32 maternity unassigned)
 - **Spouse:** Eliza E. Cole (1828–1905), married c. 1850 in Kentucky.
 
 ---

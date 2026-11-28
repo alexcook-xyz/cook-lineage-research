@@ -46,7 +46,7 @@ Status key: **applies** = the repository follows it. **applies (partly verified)
 | 25 | ISAD(G): General International Standard Archival Description | International Council on Archives | Second edition | https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/ | 28 Nov 2026 | Finding aid (optional) | applies as a guide, not full conformance |
 | 26 | Semantic Versioning | Tom Preston-Werner | 2.0.0 | https://semver.org/ | 28 Nov 2026 | Release numbers | applies |
 | 27 | Keep a Changelog | Olivier Lacan | 1.1.0 | https://keepachangelog.com/en/1.1.0/ | 28 Nov 2026 | `CHANGELOG.md` | applies |
-| 28 | Contributor Covenant | Organization for Ethical Source | 2.1 (page checked) | https://www.contributor-covenant.org/version/2/1/code_of_conduct/ | 28 Nov 2026 | `CODE_OF_CONDUCT.md` | applies; the file should name the version it uses |
+| 28 | Contributor Covenant | Organization for Ethical Source | 2.1 (page checked) | https://www.contributor-covenant.org/version/2/1/code_of_conduct/ | 28 Nov 2026 | `CODE_OF_CONDUCT.md` | partly: `CODE_OF_CONDUCT.md` says it is "adapted for research use from the Contributor Covenant style"; it is not the verbatim 2.1 text and does not claim to be |
 | 29 | Living-person rule | This project | n/a | `docs/standards/living-persons.md` | n/a | Redaction | **project convention**, grounded in the BCG Code (informed consent; no foreseeable harm) |
 
 ## NGS Guidelines are recommendations

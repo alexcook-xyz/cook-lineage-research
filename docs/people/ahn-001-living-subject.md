@@ -27,4 +27,4 @@ Not rated: living persons. Per `docs/GPS_RUBRIC.md` the label is **Accepted (liv
 
 ## Related project files
 
-[GPS rubric](../GPS_RUBRIC.md) | [Link tracker](../LINK_TRACKER.md) | [Conflict register](../CONFLICT_REGISTER.md) | [Same-name separation](../SAME_NAME_SEPARATION.md) | [Proofs folder](../proofs/) | Link proof file (when written): [link-001-to-002](../proofs/link-001-to-002.md)
+[GPS rubric](../GPS_RUBRIC.md) | [Link tracker](../LINK_TRACKER.md) | [Conflict register](../CONFLICT_REGISTER.md) | [Same-name separation](../SAME_NAME_SEPARATION.md) | [Proofs folder](../proofs/) | Link proof file (when written): [link-001-to-002](../proofs/README.md)

@@ -71,3 +71,13 @@
 - **Index or original:** original, via machine transcripts.
 - **Not read:** images; book and page numbers.
 - **Next:** read the images; Amelia OB 1-2; decide which images to archive (download needs the owner's approval of each file).
+
+### 2026-11-29 — FamilySearch full text: Amelia and cross-county searches for George Cook; Patents 21 p. 145 read
+- **Goal:** Plan rows 4, 6: any record connecting the Orange George Cook with Amelia.
+- **Search terms:** `"George Cook"` place Amelia, Virginia (1 hit: Amelia road order 1755 with Elkanah Jennings); Orange OB 5-6 `Cook Amelia` (no Cook-Amelia entry); `"George Cook" "Harris's Creek"` (0); `"George Cook" Sarah "Amelia County"` (0).
+- **Coverage:** machine transcripts through the search service; no new image opened. Also read the held image `sources/va-colonial-lva/LVA_Patents21_p145.png` (Patent Book 21 pp. 144-145).
+- **Result:** nothing found (Amelia link); found (patent)
+- **Findings:** Patent Book 21 p. 145: patent to George Cook, 400 acres, Spotsylvania, 40s to the Receiver General, 12 Feb 1742 (16th year of George II), first bound "the new Mine Bank Road, a Corner to Mr. Griffin Fantleroy's and Thomas Shelton's land", margin "George Cook 400 Acres"; the same tract he sold to Henry Lewis in 1743 (Spotsylvania DB D pp. 87-89). No importation recital. No record found that names Amelia together with Orange or Spotsylvania.
+- **Index or original:** original (held image) and machine transcripts.
+- **Not read:** Amelia OB 1-2 (not full-text searchable here); Land Office warrants and surveys for the 1750 patent; Orange and Spotsylvania tithables and quitrent rolls 1750-52.
+- **Next:** see analysis.md "What would settle it".

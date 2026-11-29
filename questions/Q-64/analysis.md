@@ -1,0 +1,53 @@
+---
+question: Q-64
+status: open
+---
+# Analysis (working): is the George Cook of the Orange importation oath, 25 May 1750, the patentee of Harris's Creek, Amelia, 3 Nov 1750?
+
+Status of this file: working analysis for the evidence analyst and the adversarial reviewer. It states what each record shows and what it does not. It does not conclude. No percentages.
+
+## The two men to be compared
+- **Man A (the oath-taker):** "George Cook made Oath that he was imported immediately into this Colony from great Brittain ... first time of his making oath ... a Right for fifty Acres ... which Right he Assigns over to Tully Choice", Orange court, 25 May 1750 (OB 5 p. 251, image held, one reader). The entry gives no residence, wife, age, ship or port.
+- **Man B (the patentee):** George Cook, 400 acres on the head branches of Harris's Creek, Amelia, by 40 shillings to the Receiver General, 3 Nov 1750 (Patents 29:316-317, image held, one reader); wife Sarah by 1768 (PE OB 4:109-110); in Amelia in Sept 1751 (OB 2 pp. 372-373, image held).
+
+## Records and what they say about identity
+| # | Record | Class (source / information / evidence) | George Cook, as the record shows him |
+|---|---|---|---|
+| 1 | Spotsylvania Patents, Patent Book 21 pp. 144-145, 12 Feb 1742 | original / primary / indirect | George Cook, 400 acres, Spotsylvania, by 40s to the Receiver General; no importation recited; first bound "the new Mine Bank Road, a Corner to Mr. Griffin Fantleroy's and Thomas Shelton's land" (image read 2026-11-29) |
+| 2 | Spotsylvania Deed Book D pp. 84-89, 184-185, 6 Sept 1743 and 4 Mar 1743/4 (images in `sources/va-colonial-fs/`) | original / primary / indirect | "George Cook of the Parish of St. George and County of Spotsylvania and Sarah his wife"; sells the 400-acre patent to Henry Lewis, 200 acres to Rev. James Marye, 200 acres (bought 1742 from George Stubblefield) to Joseph Allen; George signs, Sarah signs by mark, each examined in court |
+| 3 | Orange Deed Book 10 pp. 323-324, 15 Feb 1745/6, proved July and Aug 1746 | original / primary / indirect | Andrew Harrison and Elizabeth to "George Cook of the Parish of St. George in the County of Spotsylvania", 200 acres in St. Thomas's Parish, Orange; delivered to Cook 14 Oct 1747 |
+| 4 | Orange OB 5 (1746-1751), 29 images by machine transcript; images read only for p. 248 | original / primary / indirect | A George Cook sues and is sued by William Hunter (witnesses from Spotsylvania and Culpeper), sits on juries and grand juries (Nov 1747; 24 May 1750 p. 248, image read), stands surety, is presented in St. Thomas's Parish (Oct 1747) |
+| 5 | Orange OB 5 p. 251, 25 May 1750 | original / primary / direct for the oath; indirect for identity | the oath above; follows the grand-jury sitting of p. 248 by a day or so |
+| 6 | Patents 29:316-317, 3 Nov 1750 | original / primary / indirect | the Amelia grant above; no residence stated, no importation recital |
+| 7 | Orange Deed Book 12 pp. 43-45, June 1751 (proved 26 Sept and 24 Oct 1751) | original / primary / indirect | "George Cook and Sarah his Wife of the Parish of St. Thomas and County of Orange" sell the 200 acres bought in 1745/6; George signs; Sarah's signature or mark is not on the pages; the deed names Warrin of Spotsylvania |
+| 8 | Amelia OB 2 pp. 372-373, Sept 1751 | original / primary / indirect | "George Cook" assigned to a road crew in Amelia (a clerk's note separates him from Sheriff Abraham Cock) |
+| 9 | Prince Edward records 1760-1771 (held, earlier work) | original / primary / indirect | Wife Sarah (1768, dower release); sold the Harris's Creek land 1768 and 1771 |
+| 10 | Scott, History of Orange County, 1907, p. 226 | authored / secondary / indirect | "1750. Cook, Geo." in the importations list (a compiled list; confirms the year, not the man) |
+
+## Correlation
+1. **One man across Spotsylvania and Orange.** Records 2, 3, 4 and 7 describe a George Cook who buys Orange land in 1745/6 while "of Spotsylvania", is in the Orange court from 1746-47 as a St. Thomas's Parish resident, and sells that same Orange tract in 1751 with wife Sarah. The land chain and the wife's first name tie the Spotsylvania man (Sarah, 1743-44) to the Orange man (Sarah, 1751). Indirect evidence; Sarah is a common name; no document names a surname for her.
+2. **Man A is in Orange court the day before the oath.** Record 4 (p. 248) puts a George Cook on the Orange grand jury at the court before the oath of record 5. The oath names no residence. The simplest reading is one Orange man, but the entry does not say so.
+3. **Orange to Amelia.** The Orange man sells his Orange land in June 1751 and the Amelia George Cook is on an Amelia road crew in Sept 1751, with Man B's patent dated Nov 1750. That sequence fits one man moving to land he patented. It also fits two men. Nothing in records 6-8 names Orange, Spotsylvania or the Orange land; nothing in records 3-7 names Amelia.
+4. **The wife.** Man B's wife is Sarah (1768). The Orange man's wife is Sarah (1751). The Spotsylvania man's wife is Sarah (1743-44). Records 2 and 7 differ in one respect: Sarah signs by mark in Spotsylvania; she does not sign the 1751 Orange deed as far as the images show.
+5. **How the land was acquired.** Both patents (records 1 and 6) were bought for 40 shillings, the standard price of a treasury-right grant of 400 acres, so the method does not distinguish anyone. The importation oath assigns a 50-acre right to Tully Choice; neither patent uses it.
+
+## Conflicts
+- None is yet resolved. There is no conflict inside a single record. The open question is a gap, not a contradiction: no record places one George Cook in both Orange and Amelia.
+- Not a conflict but a point to weigh: if the oath-taker came from Great Britain in 1749-50, he cannot be the Spotsylvania man who held land from 1742. The records do not say the oath-taker was newly arrived; the oath says only that he came "immediately" from Great Britain and that this is the first time he swore it. A man who arrived before 1742 could swear in 1750 to sell the right to Choice. The oath does not date the arrival.
+
+## Hypotheses (from `plan.md`) against the evidence
+- **H1/H2 (one man, the oath-taker is the patentee; arrival either 1749-50 or earlier):** consistent with records 1-10. Needs a record that names Amelia and Orange (or Spotsylvania) together, or the Amelia patent's survey or warrant.
+- **H3/H3a (the oath-taker is a different man from the patentee):** needs a second George Cook in Orange in 1750-51 and a second Sarah, with the Orange man staying in Orange after Nov 1750. Record 7 shows the Orange man in Orange in June 1751. Record 8 shows an Amelia George Cook in Sept 1751. These do not overlap in time except that the 1751 deed was proved in Orange by witnesses without him.
+- **H0 (records cannot separate them):** not yet reached; searches remain (below).
+
+## What would settle it
+1. The Amelia patent's survey, warrant, or treasury-right receipt (Land Office), or any Amelia deed or court record that names the Orange land, Spotsylvania, Orange, or a wife Sarah in 1750-52.
+2. Orange or Spotsylvania tithable lists and quitrent rolls for 1750-52: does a George Cook still appear in Orange after Nov 1751?
+3. The Orange order-book pages for the Sept and Oct 1751 proof (OB 5 pp. 322, 332 on the images) for any remark about removal.
+4. A second reader for the key images (p. 251, DB 12 pp. 43-45, DB 10 pp. 323-324) before any of this is written as a conclusion.
+
+## Searches that found nothing (logged in `logs/browser-1.md`)
+- FamilySearch full text, Amelia place filter, "George Cook": one hit (an Amelia road order of 1755 with Elkanah Jennings); no Orange link.
+- FamilySearch full text, Orange order books 5-6, "Cook" with "Amelia": no entry connecting a Cook with Amelia.
+- FamilySearch full text, "George Cook" "Harris's Creek" and "George Cook" Sarah "Amelia County": no hits.
+- Amelia order books 1-2 are not full-text searchable here; only the LVA images already held were read.

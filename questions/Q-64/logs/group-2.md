@@ -1,0 +1,15 @@
+# Q-64 group 2 log: Patents 29:316-317
+
+### 2026-11-29 — Library of Virginia: Land Office Patents, Book 29 (archived images in repo)
+- **Searcher:** records-searcher (agent)
+- **Goal:** Plan row 2. Full text of the 3 Nov 1750 patent to George Cook, 400 acres, Harris's Creek, Amelia Co.; find any importation or headright recital, residence, survey date and surveyor, adjoiners, witnesses.
+- **Cited before opening (general elements):** Virginia Colonial Secretary's Office, Land Office Patents, Book 29 (1749-51); Library of Virginia, Richmond; repo copies `sources/va-colonial-lva/LVA_Patents29_p316.png`, `LVA_Patents29_p317.png`, and `_Cook_1750.jpg` variants. LVA URL, reel and access date were not stored with the files (gap, not re-fetched).
+- **Search terms:** Cook (George); on the page: Amelia; Harris's Creek; Hudson; Williamson; any of: import*, imported, ship, right, headright, persons, transported, Great Britain.
+- **Coverage:** Image p316 (full page, patent starts at the foot) and p317 (patent ends mid-page). The `.jpg` variants were also opened and are visually identical to the `.png` files (same page crops, same content). Not covered: any survey or warrant, the Land Office warrant book, Patents 29 index, margins cut off at the right of 317.
+- **Result:** found
+- **Findings:** [[S-va-patents-29-316-317-george-cook-1750]] (file `sources/va-colonial-lva/LVA_Patents29_p316-317_Cook_1750.md`). Grant for Forty Shillings paid to the Receiver General; 400 acres, head branches of Harris's Creek, Amelia; adjoins Hudson's and Williamson's lines; dated 3 Nov 1750, witness Thomas Lee Esq., President of the Council; marginal "Geo: Cook 400".
+- **Negatives (each checked on the image):** no importation recital of any kind; no headright; no persons-imported; no ship, master or port; no grantee residence ("of ...") or occupation; no wife named; no survey date; no surveyor; no plat; no witnesses beyond Thomas Lee; no forenames for the adjoining Hudson or Williamson.
+- **Index or original:** Image of the enrolled patent-book page (digital copy of the original). Not the index; not the microfilm; not the original at LVA.
+- **Leads (not evidence):** none seen. Hudson and Williamson adjoiners match the plan's FAN list (Charles Hudson, Thomas Williamson), but the patent gives surnames only, so the forenames are the plan's, not this record's.
+- **Next:** (1) Obtain LVA URL, reel and access date for the citation. (2) Check the right and left margins on the LVA original for endorsements cut off in these crops. (3) Look for the survey (Amelia surveyor's book or Land Office warrant and survey) and the treasury-right receipt, which could carry the surveyor, survey date and a residence; the patent has none. (4) Group 3 (Tully Choice) and group 4 to test whether the 25 May 1750 oath and this patent connect; this patent neither ties nor separates them.
+- **Uncertain readings:** "crossing" before Harris's Creek (p317 line 1) [?]; clerk's marginal "Exam?" ending; bearings and pole counts read once each.

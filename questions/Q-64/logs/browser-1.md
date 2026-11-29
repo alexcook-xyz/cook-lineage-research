@@ -1,0 +1,73 @@
+# Q-64 log, browser retrieval 1
+
+### 2026-11-29 — Internet Archive: Scott, A History of Orange County (1907), p. 226
+- **Goal:** Plan row 7 (printed literature) and group 3 follow-up: view the printed p. 226 and read the year printed beside "Cook, Geo."
+- **Search terms:** archive.org advancedsearch, title "history of orange county virginia", creator Scott (4 items); opened item `historyoforangec00scot`, viewer page 226.
+- **Coverage:** one page, upper part visible in the pane (rows through "Cole, Edward"/"Gilasby, James"). Lower rows not viewed. 3 page views, no downloads, no sign-in needed.
+- **Result:** found
+- **Findings:** Page image prints "1750. COOK, GEO." (year before name). Same page: "1750. FIELDS, MARY", "1750. COLLINS, ANN". Corrects the OCR pairing ("1738-") in [[S-scott-1907-orange-importations-p226]]. Scott is a compiled list; it confirms the year of the oath, not the identity of the man.
+- **Index or original:** printed compilation, page image (not the order book).
+- **Not read:** lower rows of the page (Cook, James; Cocke, Chas.); a second reader.
+- **Next:** Orange OB 5 pp. 245-260 images (LVA or FamilySearch; login for FamilySearch is the user's); LVA patent index for Choice, Tully.
+
+### 2026-11-29 — Web search (DuckDuckGo html): free images or text of Orange Co. Order Book 5, 25 May 1750 court (pp. 245-260)
+- **Goal:** Plan row 1: read OB 5 pp. 245-249 and 252-260 around the oath (the 24-25 May 1750 court).
+- **Search terms:** Orange County Virginia Order Book 5 1747-1754 images Library of Virginia colonial records
+- **Coverage:** one results page (10 hits); no result page opened.
+- **Result:** inaccessible
+- **Findings:** No free images or text for May 1750. Free: Wythepedia Sparacio abstracts for OB 5 pp. 1-240 only (already searched, end Mar 1749/50). Paid: Heritage Books Orange Order Book Abstracts 1749-1752 and 1753-1754 (not ordered). FamilySearch catalog 728614 (Orange order books, film; images need the user's sign-in, not opened). LVA Orange microfilm listing (www.lva.virginia.gov/collections/ccmf/VA/VA205) is a film list, not images.
+- **Index or original:** n/a
+- **Leads (not evidence):** the LVA catalog entry and FamilySearch catalog 728614 as routes to the film images.
+- **Next:** user signs in at FamilySearch and opens catalog 728614 to the OB 5 film (pp. 245-260); or borrows Heritage Books 1749-1752 via library. Retrieval issue opened for this.
+
+### 2026-11-29 — FamilySearch (signed in by the owner): Orange Co. Order Book 5 (film 33037, image group 7897258), full-text search
+- **Goal:** Plan row 1: read OB 5 around the 25 May 1750 oath (pp. 245-260).
+- **Search terms:** catalog 728614 (opened first: it is the printed Sparacio books, shelf copies only, not film); catalog koha:402491 "County Court general index to orders and minutes; order and minute books, 1734-1867" (16 reels; film 33037 = Orders v. 5-6, 1747-1763); full-text search in image group 7897258 for `Tully Choice George Cook` (488 results) and `"George Cook" imported Great Brittain` (194 results, first result opened).
+- **Coverage:** one result page opened (image 141 of 286, item 1; page headed "( 248 )"), via FamilySearch's machine transcript; image seen only as a thumbnail. About 25 page views. No downloads.
+- **Result:** found (partial: machine transcript, image not read)
+- **Findings:** [[S-orange-ob5-fs-p248-1750-05-24-grand-jury]]: a "George Cook" in the grand jury list of the 24 May 1750 court (with Andrew Harrison, who was his security in 1748); same page: Eve, Wallis, Sims, Fields, Smith, Mulholland assign importation rights (Eve to Henry Downs; Sims, Fields, Smith, Mulholland to Tully Choice).
+- **Index or original:** original (image group), via a machine transcript. Not yet read on the image.
+- **Not read:** the image itself for p. 248; pp. 245-247, 249, 252-260; the other 193 full-text hits for "George Cook"/"imported" (pages 2-10 of results); any Order Book 5 entry after 1750 naming a George Cook.
+- **Leads (not evidence):** FamilySearch full-text search of this image group is the working route for rows 1, 4, 5, 6 of the plan (Orange George Cook 1740-1755; Tully Choice).
+- **Next:** read p. 248 on the image to confirm "George Cook" on the grand jury; run full-text for George Cook across OB 5-6 (1750-1755) to see whether an Orange George Cook continues after Nov 1750; update the plan. Issue #73 can be narrowed: the film is online.
+
+### 2026-11-29 — FamilySearch: Orange OB 5 image 141 (p. 248 spread), image read, and full-text count for "George Cook"
+- **Goal:** Confirm the "George Cook" in the 24 May 1750 grand jury on the image; count George Cook entries in OB 5.
+- **Search terms:** viewer image 141 of 685 (item 1: 286 images), zoomed and panned; full-text `"George Cook"` in image group 7897258.
+- **Coverage:** one image read at high zoom (left page first lines, right page partly); the full-text list (29 images with "George Cook"; the result cards did not show snippets, so none opened). About 40 page views in this run in total: stopped at the run limit.
+- **Result:** found (image 141); partial (full-text list)
+- **Findings:** Image 141 left page reads "... George Cook, Thomas Walker, Philip Bush, John Brockman / John Gholston, John Vivion, George Smith, Andrew Harrison / ... Hawkins, Peter Mountague, William Riddle, James Haley / ... Durrett, Francis Williams & John Christopher were sworn a Grand Jury". Confirms [[S-orange-ob5-fs-p248-1750-05-24-grand-jury]] for the grand-jury line. Date at the head of the entry and page number not seen in the pane. Full-text: 29 OB 5 images contain "George Cook" (snippets seen for one: "( 79 ) George Cook Plt William..., a Witness for George Cook against William..." (a suit in 1747-48 range, p. 79, consistent with the Sparacio 1747-48 entries)).
+- **Index or original:** original, image.
+- **Not read:** the other 28 hits; the 1750-1754 George Cook entries; the date line of p. 248; OB 6.
+- **Next:** open the 28 other hits in the viewer, record each page, date and the entry (is there a George Cook in Orange after Nov 1750? any residence or a wife?); then the same full-text search on the OB 6 item (1754-1763). That is another run (view limit).
+
+### 2026-11-29 — FamilySearch full-text service: all 29 "George Cook" hits in Orange OB 5 (image group 7897258), transcripts read in one request
+- **Goal:** Plan rows 1, 4, 5, 6: every Orange record naming a George Cook 1746-1754; does he continue in Orange after Nov 1750?
+- **Search terms:** `"George Cook"`; then `"Lancelot Warren"` (8 hits in group; a second query across all collections was too large to use and was not read).
+- **Coverage:** all 29 transcript texts (machine OCR), searched by pattern in the page; no image opened except earlier image 141. Results list page and the page's own search service call (the same call the results page makes). No downloads.
+- **Result:** found
+- **Findings:** [[S-orange-ob5-fs-fulltext-george-cook-hits]]. A George Cook is in the Orange court record from 1746 (Hunter v. Cook, debt; then Cook v. Hunter, chancery, with witnesses from Spotsylvania and Culpeper), as juror (June 1750, p. 265), grand juror (Nov 1747, May 1750, p. 282), witness (p. 239), surety, presented for profane oaths in St. Thomas's Parish, and as grantor of a deed to Lancelot Warren (proved p. 322, further proved p. 332, probably Oct-Nov 1751). Lancelot Warren shares road crews with Andrew Harrison, Charles Harrison, John Cox.
+- **Index or original:** original, via machine transcripts.
+- **Not read:** the images behind 28 of the 29 hits; dates for pp. 265, 282, 322, 332; Orange Deed Books 11-12 for the Cook-Warren deed (film 370458, deeds 1734-1865); OB 6; Amelia OB 1-2 for George Cook 1751 (plan row 6).
+- **Leads (not evidence):** the Cook-Warren deed text would give his residence, wife (dower release) and land.
+- **Next:** (1) read pp. 322 and 332 images to date the deed proof; (2) full-text in the Orange deed images (catalog koha:370458) for "George Cook" "Lancelot Warren"; (3) OB 6 full-text for George Cook; (4) Amelia OB 1-2.
+
+### 2026-11-29 — FamilySearch: Orange Deed Book 12 (1751-1759), image group 007724901, images 34-35; Orange deed full-text for Cook, Harrison, Warren
+- **Goal:** Plan rows 1, 4, 5, 8: the George Cook to Lancelot Warren deed (proved Sept and Oct 1751): residence, wife, land.
+- **Search terms:** full-text `"Lancelot Warren" "George Cook"` (all collections, filtered to Orange deed books); `"Andrew Harrison" "George Cook" Orange Gholston` (Orange deeds); group 7724901 `Cook Sarah Warren`; opened images 35 and 34 in the viewer.
+- **Coverage:** transcripts of 2 deed images (1751 Cook-Warren, 1747 Harrison-Cook) and the 1759 Warren-Morton deed; images 34 and 35 opened; image 35 seen at fit size (signature block legible), image 34 not read on the image. About 25 page views in this stretch.
+- **Result:** found
+- **Findings:** [[S-orange-db12-fs-cook-warren-1751-and-harrison-cook-deeds]]. (1) 1751: "George Cook and Sarah his wife of the parish of [St.] Thomas and County of Orange" sell 200 acres in St. Thomas's Parish, Orange to Lancelot Warren of St. George's Parish, Spotsylvania, for 57 pounds (receipt 56 pounds 19s 9d); witnesses George Blakey, Lewis Collins, Charles Harrison, John Cox; proved 16 Sept and 24 Oct 1751. (2) The same 200 acres (Gholston's and Clouder's lines) came from Andrew Harrison and wife Elizabeth to "George Cook of ... the County of Spotsylvania" in an indenture of 6 Feb 174[5/6/7], recorded 1747. (3) 1759: Warren sells the tract to Jeremiah Morton, reciting that Harrison conveyed it to George Cook.
+- **Index or original:** original (deed book images), via machine transcripts; images 34-35 opened.
+- **Not read:** pages and book numbers; images 34 and the Harrison deed on the images; Sarah's privy examination; Orange DB 9-11 for other Cook entries; Spotsylvania DB for the Cook-of-Spotsylvania before 1747.
+- **Next:** read the three deed images (page numbers, dates); search Spotsylvania deed books in FamilySearch for George Cook and Sarah (issue #69); Amelia OB 1-2 (plan row 6); OB 6 for a George Cook in Orange after Oct 1751.
+
+### 2026-11-29 — FamilySearch full text: Spotsylvania deeds, "George Cook" Sarah (St. George's Parish, 1743-44)
+- **Goal:** Plan row 5 and issue #69: is the Spotsylvania George Cook (wife Sarah) the Orange man who sold to Warren in 1751?
+- **Search terms:** `"George Cook" Sarah Spotsylvania`, place Spotsylvania, Virginia; 23 hits, 4 relevant.
+- **Coverage:** transcripts only; no image opened.
+- **Result:** found
+- **Findings:** [[S-spotsylvania-deeds-fs-cook-sarah-1743-44]]. Four Spotsylvania deeds (1743-44) by "George Cook of the Parish of St. George and County of Spotsylvania and Sarah his wife" to Joseph Allen (47 pounds), Henry Lewis (12 pounds), Rev. James Marye (13 pounds), and a deed reciting a 400-acre patent. Links by name, wife Sarah and the Harrison-Cook-Warren land chain to the Orange man.
+- **Index or original:** original, via machine transcripts.
+- **Not read:** images; book and page numbers.
+- **Next:** read the images; Amelia OB 1-2; decide which images to archive (download needs the owner's approval of each file).

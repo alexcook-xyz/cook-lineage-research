@@ -51,3 +51,7 @@ Status of this file: working analysis for the evidence analyst and the adversari
 - FamilySearch full text, Orange order books 5-6, "Cook" with "Amelia": no entry connecting a Cook with Amelia.
 - FamilySearch full text, "George Cook" "Harris's Creek" and "George Cook" Sarah "Amelia County": no hits.
 - Amelia order books 1-2 are not full-text searchable here; only the LVA images already held were read.
+
+## Addendum 2026-11-29: Spotsylvania court record
+- Record 11 (Spotsylvania order books, FamilySearch machine transcripts, `sources/S-spotsylvania-ob-fs-george-cook-1738-1755-hits.md`; one entry read on the held image): a George Cook sits on Spotsylvania juries from 1741, is plaintiff against John Holladay and James Waggoner, acknowledges deeds with Sarah (1742-44), and on 7 June 1748 exhibits a runaway-slave claim in Spotsylvania (pp. 466-467), after the Orange purchase of 1745/6 and between Orange entries of Mar and May 1748.
+- Effect: a George Cook is in both courts in 1748. One man living near the Orange-Spotsylvania line could do both (St. Thomas's Parish adjoins Spotsylvania; a runaway is claimed where he is taken up). Two men would also fit. The dates of the other 16 Spotsylvania entries are not yet read; if Spotsylvania juries or suits continue after 1748 on dates when the Orange George Cook is sitting in Orange court, that favors two men. If they stop by about 1748, one man who left Spotsylvania fits. Open until the dates are read (blocked by a rate limit on FamilySearch, 2026-11-29).

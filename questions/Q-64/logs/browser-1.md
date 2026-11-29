@@ -81,3 +81,13 @@
 - **Index or original:** original (held image) and machine transcripts.
 - **Not read:** Amelia OB 1-2 (not full-text searchable here); Land Office warrants and surveys for the 1750 patent; Orange and Spotsylvania tithables and quitrent rolls 1750-52.
 - **Next:** see analysis.md "What would settle it".
+
+### 2026-11-29 — FamilySearch full text: Spotsylvania order books 1738-1749 and 1749-1755 (image group 008153251), "George Cook"; stopped on HTTP 429
+- **Goal:** Plan row 5: does a George Cook appear in Spotsylvania court after he is in Orange (1746-47 on)? Also issue #57 (Spotsylvania OB 1749-55).
+- **Search terms:** `"George Cook"` (17 images), `Cook` (50), `Cooke` (5), `"Geo Cook"` (0), `Musick` (41), `"Sarah Cook"` (0), all in group 008153251; earlier unrestricted `"George Cook" Spotsylvania` queries.
+- **Coverage:** machine transcripts, one page of results per query; one image opened for the group id only. Then a follow-up request (dates for the 17 hits) returned HTTP 429. Stopped on FamilySearch for the rest of this run.
+- **Result:** found (17 images); blocked (rate limit)
+- **Findings:** [[S-spotsylvania-ob-fs-george-cook-1738-1755-hits]]. A George Cook is in the Spotsylvania court record from 1741 (juror, plaintiff in an assault suit against John Holladay and James Waggoner, deed acknowledgments with Sarah 1743-44, runaway claim 1748). The 1749-1755 volume is online and full-text searchable, so issue #57's record can be read. None of the snippets from 1749-1755 pages names a George Cook; the 1749-55 index lines name "Cook" only.
+- **Index or original:** original, via machine transcripts.
+- **Not read:** the dates of the undated Spotsylvania jury and grand-jury entries (the key check for one man or two); the 1749-55 index "Cook" pages; images.
+- **Next:** after the rate limit lifts: date each of the 17 hits and the 1749-55 index "Cook" lines by opening the images or reading the headings; then compare with the Orange record 1746-51.

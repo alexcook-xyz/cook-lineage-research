@@ -221,6 +221,7 @@ agents:
     rules:
       - "Cross-examine every assertion against raw scan pixels."
       - "Reject unproven leaps with explicit FAIL notices."
+      - "Never write a percentage; follow docs/standards/STANDARDS.md."
 ```
 
 2. Write `.muse/workflows/genealogy_pipeline.yaml`:

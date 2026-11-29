@@ -1,5 +1,7 @@
 # Antigravity Multi-Agent Skills & Workflow Installer
 
+> Rules for every agent: label links Proved, Probable, Possible, Not established, or Disproved. Never write a percentage; follow docs/standards/STANDARDS.md.
+
 This installer configures the 5 standardized genealogical research roles as **persistent skills** and installs an automated multi-agent workflow script in Google Antigravity. Once installed, these skills are available automatically in every Antigravity session.
 
 ---

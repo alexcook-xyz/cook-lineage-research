@@ -50,7 +50,7 @@ Stage 4: Documentation (Compiler)
 
 Stage 5: Evidentiary Audit (Verifier)
 - Reject speculative connections.
-- Classify link strictly as Proven, Working Hypothesis, Under Investigation, or Refuted.
+- Classify link strictly as Proved, Probable, Possible, Not established, or Disproved (docs/GPS_RUBRIC.md). Never write a percentage; follow docs/standards/STANDARDS.md and the labels in docs/GPS_RUBRIC.md.
 ```
 
 ---

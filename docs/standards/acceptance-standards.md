@@ -1,63 +1,86 @@
-# Acceptance Standards for Lineage Profiles & Generational Proof
+# Acceptance Standards for Lineage Profiles and Generational Proof
 
-This document sets forth the official standards of evidence and completion required for any individual profile to be accepted into the **Cook Patrilineal Lineage Research Project**.
+This page says what a profile or a parent-child link needs before the project accepts it. It works with, and does not replace, three other pages:
 
----
+- **`STANDARDS.md`** names every standard the repository follows, with edition, owner, URL and verification date. If this page and the register differ, the register wins.
+- **`../GPS_RUBRIC.md`** defines the working labels and the per-link checklist.
+- **`living-persons.md`** sets the redaction rule.
 
-## 1. The Core Standard: The Genealogical Proof Standard (GPS)
-
-All genealogical conclusions in this repository must satisfy the five criteria of the **Genealogical Proof Standard (GPS)** established by the Board for Certification of Genealogists (BCG):
-
-1. **Reasonably Exhaustive Research:** Every relevant record repository and record group (vital registers, wills, administrations, deeds, mortgages, court order books, tax lists, census schedules, military files, church minutes, and cemetery registers) must be searched across the individual's known residential lifetime.
-2. **Complete & Accurate Citations:** Every asserted fact must link directly to a specific source citation created in accordance with Elizabeth Shown Mills, *Evidence Explained: Citing History Sources from Artifacts to Cyberspace*, or the *Chicago Manual of Style*.
-3. **Thorough Analysis & Correlation:** All evidence—direct, indirect, and negative—must be systematically analyzed for authenticity, date of creation, relationship to the event, and potential informant bias.
-4. **Resolution of Conflicting Evidence:** Any discrepancies (such as conflicting ages, misspelled names, hearsay birthplace statements, or competing public family trees) must be explicitly addressed, tested against primary documents, and resolved.
-5. **A Soundly Reasoned, Coherent Written Conclusion:** The connection between generations must be set forth in a clear, unambiguous written narrative demonstrating that no other reasonable interpretation exists.
+**One source of truth.** This file in `docs/standards/` is the only copy. The file `wiki/standards/acceptance-standards.md` only points here.
 
 ---
 
-## 2. Definition of a "Complete Profile"
+## 1. The core standard: the Genealogical Proof Standard (GPS)
 
-An individual profile in the project wiki is classified as **Complete** only when all of the following required elements are populated and backed by primary documentation:
+The Board for Certification of Genealogists (BCG) names five elements. Every conclusion in this repository must meet all five before it is called proved. Wording as confirmed on the BCG site (28 November 2026):
 
-- **Full Name & Known Aliases:** Complete legal name along with any recorded spelling variations (e.g., phonetic shifts like *Harlin* vs. *Arlin*, or middle initials like *George B*).
-- **Vital Chronology (Anchored Dates):**
-  - Birth date (exact date from vital certificate/Bible/gravestone, or calculated range from census/tax lists).
-  - Marriage date(s) and full name of spouse(s) with primary bond, license, or church return citation.
-  - Death date (exact date from death certificate/obituary/probate record, or *terminus ante quem* from court proving date).
-- **Residential Timeline & Geographic Loci:** A chronological table of the individual's residence, citing tax lists, deed transactions, court appearances, and federal censuses.
-- **Land & Property Records:** Watercourse location (creek/river), tract acreage, neighboring landowners, and chain-of-title references (grantor/grantee deeds, patents, or grants).
-- **Probate & Estate Settlement:** Will citations, administration bonds, inventories, account audits, and orphan/guardian records.
-- **Primary Source Plate/Image Links:** Direct file references to digitized scans of original county courthouse records.
-- **Explicit Disambiguation Matrix:** If the individual shares a common name (e.g., *George Cook*), the profile must include a disambiguation section distinguishing him from concurrent contemporaries living in the same county or adjoining watersheds.
-- **Open Research Questions:** A prioritized list of remaining archival records to be pulled or inspected.
+1. Reasonably exhaustive research.
+2. Complete and accurate source citations.
+3. Thorough analysis and correlation.
+4. Resolution of conflicting evidence.
+5. Soundly written conclusion based on the strongest evidence.
 
----
+What each element means in this repository:
 
-## 3. Standard for Accepting a Person as a "Proven Lineage Member"
+| Element | In this repository |
+|---|---|
+| 1 | Every record group a reasonable researcher would search for the place and time is searched and logged in `../RESEARCH_LOG.md`, negative results included. A locked, unread or unindexed record is listed as a gap, never as "searched." |
+| 2 | Every fact carries a citation in *Evidence Explained* (4th ed., 2024) form. Each source is classed as original, derivative or authored; each item of information as primary, secondary or undetermined; each piece of evidence as direct, indirect or negative. Records cited but not archived as an image are marked "cited, not archived" (`../CITED_NOT_ARCHIVED.md`). |
+| 3 | Sources, information and evidence are analyzed together. Same-name people are separated in `../SAME_NAME_SEPARATION.md`. |
+| 4 | Every conflict is in `../CONFLICT_REGISTER.md`, with how it was weighed, or marked "unresolved." |
+| 5 | A proof statement, proof summary or proof argument is in `../proofs/`, in NGSQ and Chicago style. If the evidence does not support a conclusion, the file says "not yet proved" and names the missing record. |
 
-For a father-to-child generational link to be formally marked as **Proven**, one of the following two evidentiary burdens must be fulfilled:
+A conclusion that meets all five **meets the GPS**. Otherwise it **does not yet meet the GPS**, and the file names the unmet element and the missing record.
 
-### Standard A: Direct Documentary Proof (Primary Record Link)
-A primary document created near the time of the event by a person with direct knowledge that explicitly names the relationship:
-- A birth certificate, baptismal record, or Bible record naming the father and mother.
-- A father's will or deed of gift explicitly stating *"my son [Name]"* or *"to my children [Names]"*.
-- An intestate heirship conveyance wherein the heirs-at-law join together to sell inherited land, explicitly identifying themselves as *"heirs at law of [Father's Name], deceased"* (e.g., Adair County DB Z:195; Pittsylvania County DB 33:101 & DB 39:242).
-
-### Standard B: Indirect Evidence & Metes-and-Bounds Assemblage (The "Virginia Standard")
-In the absence of a surviving will or explicit birth record (common in burned counties or unrecorded frontier marriages), parentage may be proven through an assemblage of indirect evidence that collectively eliminates all other alternatives:
-1. **Chain of Title Continuity:** The child inherits, occupies, pays taxes on, or sells the exact metes-and-bounds acreage originally patented or purchased by the father.
-2. **Tax List Tracking:** The son appears on the father's personal property tax [tithable](# "Colonial Virginia poll-tax unit (1620s–1780s): any free male, indentured servant, or enslaved person aged 16+, for whom the head of household paid annual colony, county, and parish taxes.") entry upon reaching age 16 or 21 before establishing his own separate household on the same watercourse.
-3. **Estate Inventory / Administration Connection:** The son serves as administrator, purchaser at the estate sale, or bondsman for the father's estate administration.
-4. **Negative Searches:** Comprehensive searches of all other men bearing the surname in the same county confirm that no other candidate father existed who could have fathered the subject during the relevant timeframe.
+**No percentages.** BCG publishes no numeric scale. This repository never states a percentage, probability or "certainty" figure.
 
 ---
 
-## 4. Status Classifications
+## 2. A complete profile
 
-Every profile in this repository is assigned one of four official evidentiary statuses:
+A person profile is complete when it has the following, each backed by a cited source:
 
-- **Proven:** Meets all criteria of the Genealogical Proof Standard with primary direct documentation or an airtight indirect chain of title.
-- **Working Hypothesis (~75–80% Probability):** Strong circumstantial and geographical correlation supported by court/deed records, but lacking an explicit naming document (e.g., the link between George B and George Cook Sr. pending in-person inspection of Will Book 1:293–294).
-- **Under Investigation:** Active archival inquiry in progress with specific open retrieval issues.
-- **Refuted / Excluded:** Candidate individuals or lineages that have been disproven through primary records and quarantined as false leads.
+- Full name and recorded variants.
+- Dated events (birth, marriage, death), each with a citation, or a stated reason it is missing.
+- Residence timeline with the records that place the person.
+- Land and property records (watercourse, acreage, neighbors, chain of title).
+- Probate and estate records.
+- Direct file references to the image of each cited record in `sources/`, or "cited, not archived."
+- A same-name section separating the person from contemporaries (see `../SAME_NAME_SEPARATION.md`).
+- A GPS checklist for the link to the father and the link to the child.
+- Open research questions: the specific missing records.
+
+Living persons are redacted under `living-persons.md`.
+
+---
+
+## 3. What a parent-child link needs
+
+A link **meets the GPS** only through the five elements above. The two kinds of evidence below are ways of satisfying elements 3 to 5. They do not replace them.
+
+### Direct evidence
+A record made near the time by someone in a position to know that names the relationship: a will or deed naming "my son," a birth certificate naming the father, or an heirship conveyance in which heirs join as "heirs at law of [father], deceased." One direct record still needs its authorship, informant and date analyzed, conflicts resolved and a written conclusion.
+
+### Indirect evidence assembled into a proof argument
+Where no record names the relationship, a proof argument may combine indirect evidence. Useful strands include chain of title for the same tract, tax-list tracking of a son from his father's household, estate administration roles, and the **negative** search that eliminates other candidate fathers. Such an argument meets the GPS only if the search for other candidates is itself reasonably exhaustive. A candidate who cannot be searched because a record is locked or unread is an unmet element 1, not an eliminated candidate.
+
+---
+
+## 4. Working labels
+
+The labels Proved, Probable, Possible, Not established, Disproved and Accepted (living) are a **project convention**, defined in `../GPS_RUBRIC.md`. They are shorthand for the written conclusion. They are not BCG grades. The older labels "Proven", "Working Hypothesis", "Under Investigation" and "Refuted / Excluded" are retired.
+
+| Old label | Replaced by |
+|---|---|
+| Proven | Proved (only where all five elements are met) |
+| Working Hypothesis | Probable or Possible (say which element is unmet) |
+| Under Investigation | Not established, plus the search plan |
+| Refuted / Excluded | Disproved, plus the record and argument |
+
+Never raise a label without a new cited record or a finished GPS element, and say which.
+
+---
+
+## 5. Per-link checklist
+
+Copy the checklist in `../GPS_RUBRIC.md` into each link file and each pull request.

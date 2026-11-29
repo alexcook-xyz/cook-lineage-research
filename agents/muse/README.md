@@ -16,7 +16,7 @@ Configure the Muse Code Genealogical Research Multi-Agent system adhering to ASD
    - `muse-genealogy-paleographer`: Reads cursive legal records, transcribes text verbatim, and audits microfilm offsets.
    - `muse-genealogy-disambiguator`: plats metes-and-bounds survey bearings, tracks annual tax lists, and correlates neighbor clusters (FAN Club).
    - `muse-genealogy-compiler`: Drafts wiki profiles and papers in Evidence Explained / Chicago format.
-   - `muse-genealogy-verifier`: Adversarial reviewer executing rigorous verification audits before any profile is marked as proven.
+   - `muse-genealogy-verifier`: Adversarial reviewer executing rigorous verification audits before any link is labeled Proved (Proved / Probable / Possible / Not established / Disproved; never a percentage; follow docs/standards/STANDARDS.md).
 
 2. Create a workflow pipeline hook `.muse/workflows/genealogy_pipeline.yaml` that triggers sequential analysis and automated peer review on all incoming courthouse records.
 
@@ -59,6 +59,7 @@ agents:
     rules:
       - "Cross-examine every assertion against raw scan pixels."
       - "Reject unproven leaps with explicit FAIL notices."
+      - "Never write a percentage; follow docs/standards/STANDARDS.md."
 ```
 
 ---

@@ -1,6 +1,6 @@
 # Cook Lineage Research Project Wiki
 
-Welcome to the internal research wiki for the **Cook Patrilineal Lineage Research Project**. This wiki documents the verified patrilineal descent of the living subject (Ahnentafel No. 1) back across the Appalachian frontier into colonial Virginia and onward to immigrant arrival.
+Welcome to the internal research wiki for the **Cook Patrilineal Lineage Research Project**. This wiki documents the patrilineal line of the living subject (Ahnentafel No. 1) back across the Appalachian frontier into colonial Virginia, with the status of each link stated under the Genealogical Proof Standard. No link is yet labeled Proved (the Q-2 household-tracking finding passed review but claims no parent-child link); the immigrant is not identified.
 
 ---
 
@@ -17,16 +17,18 @@ Welcome to the internal research wiki for the **Cook Patrilineal Lineage Researc
 
 ## 2. Generational Profiles (People)
 
-- [Ahnentafel No. 1: Living subject (details withheld)](../people/ahn-001-living-subject.md) — *Proven (99–100%)*
-- [Ahnentafel No. 2: Living line member (details withheld)](../people/ahn-002-living-line-member.md) — *Proven (99–100%)*
-- [Ahnentafel No. 4: Arlin Cook (1935–1991)](../people/ahn-004-arlin-cook.md) — *Proven (99–100%)*
-- [Ahnentafel No. 8: Russell Cook (1916–1982)](../people/ahn-008-russell-cook.md) — *Proven (99–100%)*
-- [Ahnentafel No. 16: George William Cook (1852–1935)](../people/ahn-016-george-william-cook.md) — *Proven (99–100%)*
-- [Ahnentafel No. 32: George W. Cook (c. 1813–1873)](../people/ahn-032-george-w-cook.md) — *Proven (99–100%)*
-- [Ahnentafel No. 64: George Cook ("George B," d. 1831)](../people/ahn-064-george-cook-b.md) — *Proven (99–100%)*
-- [Ahnentafel No. 128: George Cook Sr. ("the Testator," d. 1835)](../people/ahn-128-george-cook-sr.md) — *Working Hypothesis (~75–80%)*
-- [Ahnentafel No. 256: George Cook (Amelia & Prince Edward, 1750–1771)](../people/ahn-256-colonial-piedmont-ancestor.md) — *Proven Profile (99–100%) | Direct Lineage Link Hypothesis (~45–55%)*
-- [Ahnentafel No. 512+: Transatlantic Immigrant Ancestor](../people/ahn-512-immigrant-ancestor.md) — *Unidentified*
+- [Ahnentafel No. 1: Living subject (details withheld)](../people/ahn-001-living-subject.md): link to father *Accepted (living)*
+- [Ahnentafel No. 2: Living line member (details withheld)](../people/ahn-002-living-line-member.md): link to father *Accepted (living)*; the public obituaries name no children
+- [Ahnentafel No. 4: Arlin Cook (1935-1991)](../people/ahn-004-arlin-cook.md): link to father *Probable*; does not yet meet the GPS (Numident and censuses cited, not archived; no vital certificate pulled)
+- [Ahnentafel No. 8: Russell Cook (1916-1982)](../people/ahn-008-russell-cook.md): link to father *Probable*; does not yet meet the GPS (1920 and 1930 census household entries only)
+- [Ahnentafel No. 16: George William Cook (1852-1935)](../people/ahn-016-george-william-cook.md): link to father *Probable*; Q-2 (scoped, passed review) claims no parent-child link
+- [Ahnentafel No. 32: George W. Cook (c. 1813-1873)](../people/ahn-032-george-w-cook.md): link to father *Probable*; does not yet meet the GPS (identification with the Virginia heir is indirect)
+- [Ahnentafel No. 64: George Cook ("George B," d. by 1831)](../people/ahn-064-george-cook-b.md): link to father *Possible*; does not yet meet the GPS (Will Book 1:293-294 unread)
+- [Ahnentafel No. 128: George Cook Sr. ("the Testator," d. 1835)](../people/ahn-128-george-cook-sr.md): link to father *Possible*; does not yet meet the GPS (no record 1771-1780)
+- [Ahnentafel No. 256: George Cook (Amelia & Prince Edward, 1750-1771)](../people/ahn-256-colonial-piedmont-ancestor.md): documented biography 1750-1771; link to father *Not established*
+- [Ahnentafel No. 512+: Transatlantic Immigrant Ancestor](../people/ahn-512-immigrant-ancestor.md): *Not established*; Orange Co. Order Book 5:251 (1750) read, identity not established
+
+Labels are a project convention defined in [GPS_RUBRIC.md](../docs/GPS_RUBRIC.md), not BCG grades; the link tracker is [LINK_TRACKER.md](../docs/LINK_TRACKER.md).
 
 ---
 

@@ -34,3 +34,17 @@ body:
       description: Specific digital scan, transcription, and evidentiary analysis required.
     validations:
       required: true
+  - type: checkboxes
+    id: standards
+    attributes:
+      label: Standards checklist (docs/standards/STANDARDS.md, docs/GPS_RUBRIC.md)
+      description: Tick what this issue's work must keep true. Say which GPS element the work fixes.
+      options:
+        - label: "GPS element 1: reasonably exhaustive search, logged in docs/RESEARCH_LOG.md (negative and locked results included)"
+        - label: "GPS element 2: citations in Evidence Explained form; uncached records marked 'cited, not archived'"
+        - label: "GPS element 3: analysis and correlation; same-name persons separated"
+        - label: "GPS element 4: conflicts logged in docs/CONFLICT_REGISTER.md"
+        - label: "GPS element 5: written proof statement, summary or argument, or 'not yet proved'"
+        - label: "Living persons redacted; no DNA data"
+        - label: "No percentages; no conclusion raised without a new cited record"
+        - label: "Numbering follows docs/standards/ahnentafel-numbering.md"

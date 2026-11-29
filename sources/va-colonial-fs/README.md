@@ -21,3 +21,6 @@ Images downloaded from FamilySearch (signed in as the repo owner) on 29 Nov 2026
 - Page and book numbers are as written on the page; the Orange Deed Book 10 left number reads "328" and is taken as 323 from the right page, 324.
 - Terms of use: FamilySearch images are for personal research use; the repo is for research and any public release needs the rights check in the `ethics-reviewer` step (K2 in `questions/OPEN-george-cook-harris-creek.md`).
 - Original images were not edited. Cropping, if any, goes in a derivative file with `_crop` in the name.
+
+## Added 2026-11-29: Muse request M-2 (Spotsylvania order books), 16 images
+Files SP_OB_p..._*.jpg and SP_OB_img287 and img302. Original site file names were not recorded by Muse. Citation, court dates, and page readings are in sources/S-spotsylvania-ob-muse-m2-george-cook-images.md. Correction: the Allen deed (Spotsylvania Deed Book D pp. 184-185) was made 4 March 1744 Old Style = 1745 New Style, acknowledged at the court of 5 March 1744 O.S. (1745 N.S.), per page order and weekday; its file name keeps the document year.

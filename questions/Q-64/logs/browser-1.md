@@ -91,3 +91,13 @@
 - **Index or original:** original, via machine transcripts.
 - **Not read:** the dates of the undated Spotsylvania jury and grand-jury entries (the key check for one man or two); the 1749-55 index "Cook" pages; images.
 - **Next:** after the rate limit lifts: date each of the 17 hits and the 1749-55 index "Cook" lines by opening the images or reading the headings; then compare with the Orange record 1746-51.
+
+### 2026-11-29 - Muse (user-run, request M-2), ingested by Claude: Spotsylvania order books, 16 images naming George Cook
+- **Goal:** Plan row 5 / issue 69 / issue 57: date George Cook Spotsylvania court appearances.
+- **Search terms:** none (16 direct arks from the request); Muse used the viewer Transcript panel on each.
+- **Coverage:** 16 images of image group 008153251 (images 102-302 of item 1; image 287 of item 2). Muse viewed 38 pages; no block, no 429.
+- **Result:** found
+- **Findings:** [[S-spotsylvania-ob-muse-m2-george-cook-images]]. Dated entries: deeds acknowledged 4 May 1742; deed to Lewis 1743; jury 7 Aug 1744 (image-checked; Muse's 1742 wrong); grand jury 7 May 1745; Cook v. Holladay & Waggoner judgment 4 July 1749 (image-checked; Muse's 1747 wrong), after an imparlance and a plea on earlier pages; a jury shortly before 4 July 1749. No Spotsylvania entry in these images names a George Cook after July 1749.
+- **Index or original:** original (images).
+- **Not read:** court dates for eight undated entries; the 1749-1755 index Cook Dis page number; the other Spotsylvania 1749-55 pages.
+- **Next:** M-1 (Orange OB 5, 27 images) to date the Orange side; then compare the two timelines.

@@ -53,7 +53,8 @@ When tasked with historical or genealogical research, you must adopt the appropr
 ## 2. Rules
 - Never use user-contributed online trees as proof.
 - Never assert a parental link without an explicit primary document or unbroken chain of title.
-- Always distinguish between "Proven" and "Working Hypothesis."
+- Always label each link Proved, Probable, Possible, Not established, or Disproved, and name the unmet GPS element for anything below Proved.
+- Never write a percentage; follow docs/standards/STANDARDS.md and the labels in docs/GPS_RUBRIC.md.
 ```
 
 ---

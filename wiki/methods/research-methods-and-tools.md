@@ -1,5 +1,7 @@
 # Research Methods, Tools, and Evidentiary Procedures
 
+> Standards: see `docs/standards/STANDARDS.md`; link labels follow `docs/GPS_RUBRIC.md`. Never write a percentage.
+
 This document outlines the professional genealogical research methodology, analytical tools, and investigative protocols utilized in the **Cook Patrilineal Lineage Research Project**.
 
 ---

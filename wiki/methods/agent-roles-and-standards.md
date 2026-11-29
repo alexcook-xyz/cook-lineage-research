@@ -1,5 +1,7 @@
 # Professional Multi-Agent Architecture for Genealogical Research & Documentation
 
+> Standards: every agent follows `docs/standards/STANDARDS.md` and the labels in `docs/GPS_RUBRIC.md` (Proved, Probable, Possible, Not established, Disproved; a project convention, not BCG grades). Never write a percentage.
+
 This specification defines the standard multi-agent architecture, division of responsibilities, evidentiary workflows, and quality gates for the **Cook Patrilineal Lineage Research Project**.
 
 ---
@@ -69,7 +71,7 @@ To adhere to industry best practices, the research architecture divides responsi
   - Enforces neutral, evidence-driven prose without synthetic banners, fake journal mastheads, or personal thesis language.
 
 ### Role 5: Independent Evidentiary Verifier (GPS Auditor)
-- **Core Mission:** Acts as an adversarial quality gate before any profile or generational link is marked as *Proven*.
+- **Core Mission:** Acts as an adversarial quality gate before any profile or generational link is labeled *Proved* under `docs/GPS_RUBRIC.md` (all five GPS elements met and an adversarial review passed). The verifier never writes a percentage.
 - **Core Methodology:**
   - Performs cross-checks comparing drafted claims against original primary scans.
   - Verifies zero tolerance for unsupported generational leaps, unverified secondary trees, or prohibited topics.
@@ -103,5 +105,5 @@ To adhere to industry best practices, the research architecture divides responsi
 │ 5. Verifier Sign-off    │ ──> Independent verification against GPS criteria
 └───────────┬─────────────┘
             ▼
-[ Profile Updated: PROVEN / WORKING HYPOTHESIS ]
+[ Link labeled: Proved / Probable / Possible / Not established / Disproved ]
 ```

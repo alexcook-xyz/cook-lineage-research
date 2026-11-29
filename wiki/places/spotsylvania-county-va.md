@@ -41,7 +41,8 @@ A detailed direct audit of *Virginia Land Office Patents No. 21, pp. 145–146* 
 
 ---
 
-## 3. Why This Link Remains Under Test (~65–70% Probability)
+## 3. Why This Link Remains Under Test (Possible; does not yet meet the GPS)
 
+- **Status:** The identification of the Spotsylvania George Cook with the 1750 Amelia patentee (Ahnentafel No. 256) is labeled Possible. Elements 1 (Spotsylvania order book and will index not fully read) and 3 (same-name separation) are unmet.
 - **For the Match:** Identical husband and wife names (**George Cook & Sarah** in Spotsylvania 1743 and Prince Edward May 1768), [treasury right](# "Colonial land patent acquired through a cash payment of 5 shillings per 50 acres, distinct from headright grants based on passenger importation.") land purchasing, timing (`June 1748` Spotsylvania → `Nov 1750` Amelia), and the shared **Elexius Musick** neighbor tie reaching Sandy Creek in 1780.
 - **For Caution:** Between 1777 and 1783, a `George Cook` (with wife **Mary** and witness `Wm. Cook`) bought and sold ~220 acres in Spotsylvania. Because **Spotsylvania Order Book 1749–1755** has only been checked on pages 1–2 and the **General Index to Wills (1722–1947, Film 34055 / DGS 7645804)** is locked, **GitHub Issue #13** tracks verifying whether the 1741–1748 George Cook left Spotsylvania between 1748 and 1750 or stayed concurrently.

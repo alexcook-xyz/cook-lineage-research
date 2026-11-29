@@ -56,5 +56,5 @@ Each platform installer includes an automated workflow pipeline that chains thes
 └──────────────┬───────────────┘
                │
                ▼
-[ Verified Proven Lineage Record Committed ]
+[ Link Labeled per docs/GPS_RUBRIC.md and Committed ]
 ```

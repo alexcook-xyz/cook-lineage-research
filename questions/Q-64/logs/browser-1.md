@@ -101,3 +101,13 @@
 - **Index or original:** original (images).
 - **Not read:** court dates for eight undated entries; the 1749-1755 index Cook Dis page number; the other Spotsylvania 1749-55 pages.
 - **Next:** M-1 (Orange OB 5, 27 images) to date the Orange side; then compare the two timelines.
+
+### 2026-11-29 - Muse (user-run, request M-1), ingested by Claude: Orange OB 5, 27 images naming George Cook
+- **Goal:** Plan rows 1, 4, 5, 8: date George Cook Orange court appearances and the Cook-Warren deed proof.
+- **Search terms:** none beyond one full-text search; 27 direct arks. Transcript panel disabled for this collection.
+- **Coverage:** 27 images of image group 007897258; about 45 page loads; no block, no 429.
+- **Result:** found
+- **Findings:** [[S-orange-ob5-muse-m1-george-cook-images]]. Image-checked dates: jury 28 June 1750 (pp. 262-263); grand jury 22 Nov 1750 (p. 283); Cook-Warren deed proved 26 Sept 1751 (p. 322) and further proved 24 Oct 1751 by John Cox (p. 333). Muse misdated three of these to 1753/1754 and read Cox as Cook. Cook v. Hunter chancery decree at pp. 278-279 with witnesses from Spotsylvania and Culpeper.
+- **Index or original:** original (images).
+- **Not read:** court dates for the undated entries; Muse neighbour images.
+- **Next:** write the identity argument (person-dedupe) and decide whether Q-64 is resolved or stalled; the Amelia side still needs the 1750 patent survey or an Amelia record naming Orange.

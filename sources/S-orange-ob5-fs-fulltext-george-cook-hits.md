@@ -38,3 +38,6 @@ BROWSER TRANSCRIPTION, UNVERIFIED. FamilySearch's machine-generated transcript t
 - Lancelot Warren is listed in an Orange road crew with Andrew Harrison, Charles Harrison and John Cox (p. 332 area), the same men who appear with George Cook in 1748-50. So the George Cook who sold to Warren is likely the Orange man; the deed itself (Orange Deed Book 11 or 12, 1751-52) would give his residence, wife and land. Not concluded.
 - The Amelia patentee of 3 Nov 1750 is not placed in Orange by anything here. Whether the Orange man went to Amelia in 1750-51, or stayed in Orange until the sale to Warren, is the open question for [[Q-64]].
 - Not read: the 27 other images on the image; the pages where the OCR missed "Cook" (or wrote "Cooke", "Coke", "Cock"); Order Book 6 (1754-1763), a separate item.
+
+## Corrections from the Muse M-1 images (2026-11-29)
+The machine-transcript page hints above were wrong in places. On the images: the Cook v. Hunter witness orders are on pp. 278-279 (not p. 79); the Cook v. Hunter continuance is on p. 252 (not 253); the Cook-Warren deed first proof is at p. 322 (26 Sept 1751) and the further proof at pp. 332-333 (24 Oct 1751, by John Cox); the grand jury with George Cook is at pp. 282-283 under 22 Nov 1750; the trial jury with him is at p. 262 (28 June 1750). See sources/S-orange-ob5-muse-m1-george-cook-images.md.

@@ -1,6 +1,6 @@
 # Cook Lineage Research Project Wiki
 
-Welcome to the internal research wiki for the **Cook Patrilineal Lineage Research Project**. This wiki documents the patrilineal line of the living subject (Ahnentafel No. 1) back across the Appalachian frontier into colonial Virginia, with the status of each link stated under the Genealogical Proof Standard. Only one link (Ahn. 16 to Ahn. 32, limited scope) is labeled Proved; the immigrant is not identified.
+Welcome to the internal research wiki for the **Cook Patrilineal Lineage Research Project**. This wiki documents the patrilineal line of the living subject (Ahnentafel No. 1) back across the Appalachian frontier into colonial Virginia, with the status of each link stated under the Genealogical Proof Standard. No link is yet labeled Proved (the Q-2 household-tracking finding passed review but claims no parent-child link); the immigrant is not identified.
 
 ---
 
@@ -21,7 +21,7 @@ Welcome to the internal research wiki for the **Cook Patrilineal Lineage Researc
 - [Ahnentafel No. 2: Living line member (details withheld)](../people/ahn-002-living-line-member.md): link to father *Accepted (living)*; the public obituaries name no children
 - [Ahnentafel No. 4: Arlin Cook (1935-1991)](../people/ahn-004-arlin-cook.md): link to father *Probable*; does not yet meet the GPS (Numident and censuses cited, not archived; no vital certificate pulled)
 - [Ahnentafel No. 8: Russell Cook (1916-1982)](../people/ahn-008-russell-cook.md): link to father *Probable*; does not yet meet the GPS (1920 and 1930 census household entries only)
-- [Ahnentafel No. 16: George William Cook (1852-1935)](../people/ahn-016-george-william-cook.md): link to father *Proved (limited scope)*; meets the GPS as scoped by Q-2, which claims no parent-child link
+- [Ahnentafel No. 16: George William Cook (1852-1935)](../people/ahn-016-george-william-cook.md): link to father *Probable*; Q-2 (scoped, passed review) claims no parent-child link
 - [Ahnentafel No. 32: George W. Cook (c. 1813-1873)](../people/ahn-032-george-w-cook.md): link to father *Probable*; does not yet meet the GPS (identification with the Virginia heir is indirect)
 - [Ahnentafel No. 64: George Cook ("George B," d. by 1831)](../people/ahn-064-george-cook-b.md): link to father *Possible*; does not yet meet the GPS (Will Book 1:293-294 unread)
 - [Ahnentafel No. 128: George Cook Sr. ("the Testator," d. 1835)](../people/ahn-128-george-cook-sr.md): link to father *Possible*; does not yet meet the GPS (no record 1771-1780)

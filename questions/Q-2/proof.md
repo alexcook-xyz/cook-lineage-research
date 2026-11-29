@@ -1,5 +1,6 @@
 ---
 question: Q-2
+status: resolved
 conclusion_confidence: proven
 ---
 

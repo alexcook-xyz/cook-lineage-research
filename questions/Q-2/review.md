@@ -1,5 +1,7 @@
 ---
 question: Q-2
+status: resolved
+verdict: pass
 ---
 
 # Q-2 Adversarial Review

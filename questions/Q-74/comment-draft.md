@@ -4,7 +4,7 @@ status: in-progress
 ---
 # Draft GitHub comment (NOT posted)
 
-No issue exists for this question yet. If you open one titled "[Open question]: Is George Cook Senor. of the 1783 deed (DB 7:106-107) the same man as George Cook Senr Decd of the 1837 sale (DB 39:319-320)?", post the following on it. Branch `q/74-george-cook-1783-sr-is-1835-testator`, question folder `questions/Q-74/`.
+Issue #74 now exists for this question (opened 30 Nov 2026). The text below is still a draft and has NOT been posted. Branch `q/74-george-cook-1783-sr-is-1835-testator`, question folder `questions/Q-74/`.
 
 ---
 

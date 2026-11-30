@@ -1,6 +1,6 @@
 ---
 question: Q-74
-issue: none yet (draft issue text is in the final report; no GitHub issue has been created)
+issue: 74
 status: in-progress
 second_opinion: true
 ---

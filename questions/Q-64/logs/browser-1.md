@@ -234,3 +234,9 @@
 - **Index or original:** original (the vestry book).
 - **Next:** read the 1763/64, 1767/68 and 1771/72 processionings by eye for the Venable/Simmons precinct, after the rate limit clears. The Orange 1752-53 tithables are still the open test for link 3.
 - **Addendum (same day, retry):** the machine-text searches `Fain` (images 66, 73), `Mackie` (73, 89; image 89 is a return in a Mackie/Truman/Hill precinct with no Cook), `Grisham` (0) and `Newman` (13 only) completed. No other return in the machine text names the 1760 neighbours together, so the later processionings of the Venable/Simmons precinct were not found by search. Newman appears only at the 1759 levy, so there is no earlier levy entry for Mary Cook in the machine text. Lead logged in identity.md item 10 (who was Mary Cook).
+- **Addendum (same day, read by eye):** images 72-102 read on the images (vestry book pp. 61-86).
+  - 1760 returns: no Cook beyond image 73.
+  - 1763 orders, then the 1763-64 returns (images 81-93): no George Cook. Image 85 walks the Venable/Simmons group (Simmons, Venables, Caldwells, Donald, Fulton, Armstrong). Image 87 walks his 1753-55 neighbours between Vaughan's and Sawney's Creeks (Walker, Jennings, Hill, Porter). Image 93 lists "Locketts Land no body to shew the lines".
+  - 1767 orders (images 94-95), with no returns after them.
+  - Images 96-100: later unrelated writing. Images 101-102: end of film. No 1771-72 processioning in the book.
+  - Result: nothing found after 1760 (negative). Source note updated.

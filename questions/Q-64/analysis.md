@@ -72,3 +72,8 @@ Status of this file: working analysis for the evidence analyst and the adversari
 
 ## Addendum 2026-11-29 (Land Office index)
 - Record 15 (`sources/S-lva-land-office-index-george-cook-grants.md`): the Library of Virginia index confirms the 1750 Amelia patent and lists only two other grants to a George Cook (Pittsylvania 1785, West Virginia 1855). It catalogues no survey, warrant, or treasury-right receipt for the 1750 patent; survey plats are held only for Northern Neck grants. The Land Office route therefore cannot supply a residence for the 1750 grantee. Link 3 stays `possible`.
+
+## Addendum 2026-11-30 (tithables)
+- Record 16 ([[S-amelia-tithables-fs-nash-lists-1750-1753]]; images read by Claude): John Nash's Amelia lists of tithables, taken "by order of Court" each June. "Geo. Cook" is on the list of 10 June 1753, next to Robert and Elkanah Jennings. No George Cook is on Nash's lists of June 1750, 1751 or 1752, which carry the same neighbours. George Combs is on the lists from 1749 to 1753 as a separate man.
+- Effect: the Amelia George Cook is first a tithable in Nash's precinct by June 1753. The road order of Sept 1751 and the 1753 list share neighbours (Jennings, Walker), which joins A2 to the 1753 tithable by neighbours (inference). The lists do not name Orange, Spotsylvania, a wife or land, so they do not join the counties. His absence from the June 1750 and 1751 lists fits a man who was still in Orange then. His absence from the June 1752 list is unexplained (omission, another precinct, or not yet resident). Link 3 stays `possible`.
+- The Orange lists for 1752 and 1753 (LVA Accession 24095; Little 1988) are the remaining tithable test and are not online.

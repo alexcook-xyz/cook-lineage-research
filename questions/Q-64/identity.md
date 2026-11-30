@@ -128,6 +128,15 @@ Not yet searched, in the order planned:
 7. A FAN table for S, O and A (witnesses, sureties, neighbours, crew members).
 8. Done 2026-11-30: Prince Edward deeds (DB 1-5, 1754-1783) and order books (1754-1785), by machine text, with the key entries read on the images. The deeds of 1768 and 1771, the 1768 dower release and the 1760 levy entries are in [[S-prince-edward-db3-db4-fs-cook-guill-1768-cook-wilkerson-1771]] and [[S-prince-edward-ob4-fs-george-cook-1760-1770]]. Neither deed nor any order-book entry names Orange, Spotsylvania or an earlier residence.
 9. The Choice patent (Louisa, 1755, C&P 6:110).
+10. **Lead to investigate: who was Mary Cook?** At the St. Patrick's Parish levy of 26 Oct 1759, Daniel Newman was paid 125 "for keeping [M]ary Cook to the time of her [De]ath and Burying her" ([[S-st-patricks-vestry-book-fs-processioning-1755-1774-cook]], image 13). She was dead by Oct 1759. Her relation to George Cook is not stated. Daniel Newman was George Cook's neighbour on the 1755 and 1758 Prince Edward lists. Possibilities to test (none shown):
+    - George's mother or another older kinswoman;
+    - a widow of another Cook;
+    - an unrelated pauper.
+    Where to look:
+    - earlier St. Patrick's levies (1755-59), for when Newman began keeping her and any note of her origin;
+    - Prince Edward order books 1754-59, for an order putting her on the parish or binding out children;
+    - Amelia (Nottoway or Raleigh Parish) and Orange (St. Thomas's Parish) levies before 1754, for a Mary Cook as a parish charge;
+    - Prince Edward wills and inventories, 1754-60.
 
 ## Source reliability notes
 - Muse misread dates and pages in about a dozen places; every date marked "read by Claude" above was checked on the image. Entries marked Muse are unverified.

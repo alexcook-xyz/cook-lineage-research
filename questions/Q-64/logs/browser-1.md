@@ -131,3 +131,12 @@
 - **Index or original:** index (derivative).
 - **Not read:** the Land Office patent images other than those held; Prince Edward 1754-57 tithables; Amelia deeds.
 - **Next:** Amelia order book images for 1750-52 beyond OCR; McConnaughey abstracts of Amelia unrecorded deeds and miscellaneous records (printed books); decide whether to mark Q-64 stalled.
+
+### 2026-11-29 - Library of Virginia Chancery Records Index: Orange County 1750-005, George Cook v. William Hunter
+- **Goal:** Identity links 1 and 2: a bill, answer or deposition that states George Cook's residence, earlier residence in Spotsylvania, wife, or arrival.
+- **Search terms:** direct case URL `case_detail.asp?CFN=137-1750-005` (index number from earlier work).
+- **Coverage:** the whole case file, 38 scanned images (reel 709); no sign-in.
+- **Result:** found
+- **Findings:** [[S-lva-orange-chancery-1750-005-cook-v-hunter]]. Bond 6 June 1746 "I, Geo. Cook in Spotsylvaina", signed by him; endorsed "he lives now in Orang"; Orange writ 30 Oct 1747 to take "George Cook otherwise called I Geo. Cook in Spotsylvania"; bill by 24 June 1748 "George Cook of the said County" (Orange); Hunter's answer sworn 22 Sept 1748; Dr Edward Jones: Cook's wife (unnamed) ill about 1746; injunction bond June 1750; Orange decree 25 Aug 1750 reversed by the General Court April 1751. Nothing on the wife's name, origin, arrival or the importation right.
+- **Index or original:** original (scanned case papers). All 38 images read by two blind AI readers per page plus a reconciler; key passages read on the image by Claude.
+- **Next:** identity link 1 raised to probable; link 2 and link 3 unchanged. Next record groups: Amelia order books 1750-54; Sarah's dower release; tithables.

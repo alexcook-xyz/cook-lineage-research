@@ -41,16 +41,23 @@ Evidence for:
 1. The 200 acres bought from Harrison by "George Cook of St. George's Parish in the County of Spotsylvania" in Feb 1745/6 is the tract that "George Cook and Sarah his wife of the parish of St. Thomas and County of Orange" sold in June 1751: same bounds, and the 1759 Warren to Morton deed recites Harrison's conveyance to George Cook. This joins **the buyer from Spotsylvania** to O by a document.
 2. S is of St. George's Parish, Spotsylvania, with wife Sarah, in 1742-45. The 1745/6 buyer is of the same parish and county. This joins **the buyer** to S by name, parish and county only.
 3. Both have a wife Sarah. Sarah is a common name, so this adds little.
+4. **The Cook v. Hunter case papers (added 2026-11-29)** ([[S-lva-orange-chancery-1750-005-cook-v-hunter]], read by Claude on the images):
+   - On 6 June 1746 at Fredericksburg, "I, Geo. Cook in Spotsylvaina" signed a bond to William Hunter for £35 (img 18). This is four months after the Harrison deed to George Cook "of St. George's Parish, Spotsylvania".
+   - Someone wrote on the back of that bond "he lives now in Orang" (img 17, undated).
+   - On 30 Oct 1747 the Orange clerk issued a writ telling the sheriff of Orange to take "George Cook otherwise called I Geo. Cook in Spotsylvania" on that bond (img 16). The Orange court treated the debtor "in Spotsylvania" and the man in Orange as one person.
+   - By 24 June 1748 he sued Hunter in Orange chancery as "George Cook of the said County" (img 2). The suit concerned the same 1746 transaction, so it is the same man. This is the Cook v. Hunter suit in the Orange order book (pp. 164-165, 184-185, 278-279).
+   - He had a wife about 1746 (Dr Edward Jones, img 26; she is not named).
+   - The case papers join a George Cook "in Spotsylvania" in June 1746 to O by a document. They date the move to Orange to between June 1746 and Oct 1747. That fits the Harrison purchase of Feb 1745/6, recorded in Orange in Oct 1747.
 
 Evidence against or limiting:
 1. Records place a George Cook in both courts in the same months: Orange on 24 Feb 1748/9, 22 June 1749 and 23 Nov 1749; Spotsylvania in his suit to 4 July 1749 and on a trial jury about mid-1749. A plaintiff acting by attorney need not be present, but a juror must be. A Spotsylvania juror in 1749, three years after the Orange purchase, fits a second George Cook still living in Spotsylvania as well as it fits one man near the county line.
 2. The Spotsylvania 1749-55 index (image 287) has a "Cook" entry not yet read, and Spotsylvania Deed Books E-F were not searched.
-3. No record names S and O together.
+3. No record names S (the 1742-45 man with wife Sarah and the 400-acre patent) and O together by land or by Sarah. The chancery file joins "Geo. Cook in Spotsylvania" of 1746 to O. The join from S to that 1746 man is still name, county, timing, a wife, and the Harrison deed's parish.
 
 The earlier argument that the two county records "alternate" (no Orange entry June 1748 to March 1750) is withdrawn: it rested on the Sparacio abstract, which is not a George Cook search, and the images above disprove it.
 
-Weighing: the information is primary, from two clerks. The document chain joins the 1745/6 buyer to O; the join from S to the buyer is name, parish, county and wife's first name, without a record naming both. The 1749 jury service weighs against a simple one-man reading and has not been explained.
-**Proposed grade: possible**, close to probable. To reach probable: show that the 1749 Spotsylvania juror is not a second man (for example, a Spotsylvania record of another George Cook, or of this one's residence), or find a record naming S and O together (an Orange record reciting the Spotsylvania sales, Sarah's dower release, or a tithable list). Then a second reader.
+Weighing: the information is primary, from two counties' clerks, and now includes Cook's own signed bond. Two documents join a Spotsylvania George Cook of 1745-46 to O: the Harrison deed (a buyer "of St. George's Parish, Spotsylvania") and the Hunter bond and writ (a debtor "in Spotsylvania" who "lives now in Orang"). The two joins are independent of each other. S was in St. George's Parish, Spotsylvania, with a wife, through 1745. So the Spotsylvania man who moved to Orange in 1746-47 fits S in name, county, parish, wife and time. The 1749 Spotsylvania juror is unexplained. It may be a second George Cook who stayed in Spotsylvania, which would not break the join of S to O.
+**Proposed grade: probable** (raised 2026-11-29 on the chancery papers). To reach proven: a record naming S's land or wife Sarah together with O, or a record identifying the 1749 Spotsylvania juror. Then a human second reader and the `adversarial-reviewer`.
 
 ## Link 2: W (the oath-taker) is O
 Evidence for:
@@ -85,7 +92,7 @@ Weighing: name, wife's first name, and timing, with no document joining the coun
 **Proposed grade: possible.** To reach probable: an Amelia survey, warrant, or treasury-right receipt naming a residence in Orange or Spotsylvania; an Amelia, Orange or Prince Edward record that recites the Orange sale or the Spotsylvania history; or tithable lists of 1750-52 showing the Orange George Cook leaving Orange when A appears in Amelia.
 
 ## Conclusion by link (not reviewed)
-- Spotsylvania man = Orange man: possible (close to probable).
+- Spotsylvania man = Orange man: probable (chancery papers, 2026-11-29).
 - Oath-taker = Orange man: possible.
 - Orange man = Amelia man: possible; A1 = A2 = A3 is itself an inference.
 - Therefore the oath-taker = the Amelia patentee: possible. Q-64 is not resolved at the GPS standard.
@@ -99,7 +106,7 @@ Weighing: name, wife's first name, and timing, with no document joining the coun
 
 ## Search not yet exhaustive
 Not yet searched, in the order planned:
-1. Cook v. Hunter chancery papers (LVA Chancery, Orange, 1750-005): bills and depositions may give residence and history.
+1. Done 2026-11-29: Cook v. Hunter chancery papers (LVA Chancery, Orange, 1750-005), all 38 images. They give the Spotsylvania-to-Orange move and a wife about 1746. They say nothing on his wife's name, his origin, his arrival, or the importation right, and nothing after 1751 (the General Court reversed the decree in April 1751).
 2. Amelia order books 1750-54 (DGS 7893731, 7893732), page by page for George Cook (OCR is poor).
 3. Sarah's dower release or examination for the 1751 Orange deed (Orange OB 5 and DB 12, after Oct 1751).
 4. Whether Orange, Spotsylvania or Amelia tithable or quitrent lists for 1750-52 survive.

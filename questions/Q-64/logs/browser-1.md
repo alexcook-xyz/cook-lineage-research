@@ -111,3 +111,13 @@
 - **Index or original:** original (images).
 - **Not read:** court dates for the undated entries; Muse neighbour images.
 - **Next:** write the identity argument (person-dedupe) and decide whether Q-64 is resolved or stalled; the Amelia side still needs the 1750 patent survey or an Amelia record naming Orange.
+
+### 2026-11-29 - FamilySearch catalog and full text; VTRC Amelia road orders PDF: Amelia sources for George Cook, 1750-52
+- **Goal:** Plan row 6 and identity link 3: a record naming a George Cook in Amelia that also names Orange or Spotsylvania, or an Amelia appearance before Sept 1751.
+- **Search terms:** FamilySearch catalog, place Amelia, Court records (14 items; order books 1735-1904 koha:275453: DGS 7893731 v.1-2 1735-1751, 7893732 v.3-5 1751-1760); full text in both groups for "George Cook", Cook, Cooke; web search for the road orders; text search of the VTRC PDF for Cook, Cooke, Coock, Cock, Harris.
+- **Coverage:** two Amelia order-book image groups by machine OCR (poor for 1746-51); one published transcription of road orders 1735-1753 read in full by text search.
+- **Result:** partial (one new Amelia date); nothing found for the cross-county link
+- **Findings:** [[S-vtrc-amelia-road-orders-1735-1753-george-cook]]. The only George Cook in Amelia road orders is the crew list of 26 Sept 1751 (order book p. 371), the same day as the first proof in Orange of the Cook-Warren deed. No George Cook in any earlier Amelia road order, none in 1752-53, none naming Harris's Creek. FamilySearch full text for Amelia: "George Cook" gives one hit, a 1755 road crew (George Cook with Elkanah Jennings, Childs, Walker). Other Cooks in Amelia are Abraham Cock/Cooke (justice), William Cooke (justice), John Cook Jr (Amelia, 1750s; a different family).
+- **Index or original:** derivative (published transcription) and OCR of original images.
+- **Not read:** Amelia order-book images for 1750-52 beyond OCR; Amelia deed books; Amelia tithables; the Land Office survey or warrant for Patents 29:316-317.
+- **Next:** Amelia order book images for Sept 1751 neighbours and any entry earlier in 1751; Land Office records; Prince Edward 1754-57 tithables for George Cook (if the Amelia patent land fell in the new county).

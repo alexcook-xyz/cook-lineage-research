@@ -27,19 +27,19 @@ Retrieved by Muse on 2026-11-29 (request M-1, user-run). Muse's text is UNVERIFI
 ## Entries (George Cook only)
 | File | Pages and date | Entry |
 |---|---|---|
-| `OR_OB5_img132_GrandJury_1747.jpg` | Nov 1747 (heading read by Muse: 21st regnal year, MDCCXLVII) | grand jury "... Andrew Harrison George Cook, Mumford Stevens ..." |
+| `OR_OB5_p230-231_GrandJury_1749.jpg` | 23 Nov 1749 (heading read on the image: 23rd regnal year; Muse said 1747) | grand jury "... Andrew Harrison George Cook, Mumford Stevens ..." |
 | `OR_OB5_img55_Presentment_ProfaneOaths_undated.jpg` | undated | "We Likewise do present George Cook for swearing two Profane oaths living in St Thomas" |
 | `OR_OB5_p84-85_Surety_Attachment_undated.jpg` | undated (Nov 1747 by the Sparacio abstract) | "Upon an Attachment brought by Tully Choice against the Estate of John Morgan George Cook came into Court and undertook for the said Morgan" (p. 85) |
 | `OR_OB5_img70_HuntervCook_Debt_undated.jpg`, `..._img82_...`, `..._img90_...` | undated | William Hunter v. George Cook, In Debt: defendant called and came not (Wythe for Hunter); Sison and Bramham undertake; settled with a balance |
 | `OR_OB5_img71_Presentments_Dismissed_undated.jpg` | undated | presentments against John M. Conny, George Cook, William Pannel dismissed |
 | `OR_OB5_img76_Jury_undated.jpg`, `..._img136_...`, `..._img149_...` | undated | trial juries naming George Cook |
-| `OR_OB5_img99_CookvHunter_Chancery_1748.jpg` | left-page heading Friday 23 Feb 1748 | Cook v. Hunter, In Chancery: time to consider the answer and reply |
+| `OR_OB5_p162-163_CookvHunter_Chancery_1748.jpg` | left-page heading Friday 23 Feb 1748 (p. 162; image-checked) | Cook v. Hunter, In Chancery: time to consider the answer and reply |
 | `OR_OB5_p162-163_Jury_1748.jpg` | margin note refers to July 1748 | Shedden v. Morgan jury "... Francis Moor John Knight & George Cook" (p. 163) |
 | `OR_OB5_p164-165_CookvHunter_Chancery_1749.jpg` | court before the heading "Friday the twenty third of June 1749" (p. 165) | Cook v. Hunter: replication put in, commission awarded |
 | `OR_OB5_img117_...`, `..._img93_...`, `..._img127_HunterPetition_...`, `..._img125_...`, `..._img137_...`, `..._img151_...` | undated (img137: a heading below reads Saturday 28th of March 1749) | Cook v. Hunter in chancery, Hunter's petition against Cook (Cook confesses judgment), continued entries, injunction security |
 | `OR_OB5_p210-211_CookvHunter_ChanceryAndJury_undated.jpg` | undated | commission entry (p. 210); Buchanan & Hamilton v. Knight jury "... Andrew Harrison, Isaac Smith ... George Cook Joseph Reynolds & Edward Price" (p. 211) |
 | `OR_OB5_p252-253_CookvHunter_Chancery_undated.jpg` | undated | "George Cook Plt agst William Hunter Gent Deft In Chancery Continued till the Next Court" (p. 252) |
-| `OR_OB5_img146_Witness_CoxvHarrison_undated.jpg` | undated; Muse's "22nd 1753" is unreliable (page order puts it in mid-1750; the machine transcript gave 28 June 1750) | "On the Motion of George Cook a Witness for Wm Cox agt Andrew Harrison ... for his coming thirteen Miles once out of Spotsylvania County" |
+| `OR_OB5_p258-259_Witness_CoxvHarrison_1750.jpg` | 28 June 1750 (heading on p. 259, image-checked) | "On the Motion of George Cook a Witness for Wm Cox agt Andrew Harrison ... for his coming thirteen Miles once out of Spotsylvania County" |
 | `OR_OB5_p262-263_Jury_1750.jpg` | 28 June 1750 (image-checked) | jury with George Cook (King v. Eubank) |
 | `OR_OB5_p278-279_CookvHunter_WitnessesFromSpotsylvania_undated.jpg` | undated (continues the court before; Sept-Oct 1750 by page order) | Cook v. Hunter chancery decree: Hunter perpetually enjoined from execution on a judgment of 26 pounds 7s 11d, Cook to recover 8 pounds 12s 1d with costs; John Allan awarded 370 pounds of tobacco for four days and coming "twice forty five Miles from Spotsylvania County"; William Clark 215 pounds for five days, "three times Ten Miles out of Culpeper County" (p. 279) |
 | `OR_OB5_p282-283_GrandJury_1750.jpg` | 22 Nov 1750 (image-checked) | grand jury with George Cook |

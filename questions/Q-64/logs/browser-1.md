@@ -121,3 +121,13 @@
 - **Index or original:** derivative (published transcription) and OCR of original images.
 - **Not read:** Amelia order-book images for 1750-52 beyond OCR; Amelia deed books; Amelia tithables; the Land Office survey or warrant for Patents 29:316-317.
 - **Next:** Amelia order book images for Sept 1751 neighbours and any entry earlier in 1751; Land Office records; Prince Edward 1754-57 tithables for George Cook (if the Amelia patent land fell in the new county).
+
+### 2026-11-29 - Library of Virginia catalog (Land Patents and Grants index): George Cook as grantee
+- **Goal:** Plan row 2 / identity next steps: a survey or warrant for Patents 29:316, other George Cook grants.
+- **Search terms:** `George Cook Amelia 1750 patent`; `creator contains Cook, George grantee` (3 results).
+- **Coverage:** two search result pages and two catalog records opened in the pane; no sign-in; no download.
+- **Result:** found (index entries); nothing found (survey or warrant)
+- **Findings:** [[S-lva-land-office-index-george-cook-grants]]. The 1750 record confirms 400 acres on the head branches of Harris's Creek, Amelia, Patents 29 p. 316 (reel 27). Other grants to George Cook: Pittsylvania 1785 (44 acres, Upper Double Creek, Grants P p. 455) and a West Virginia grant of 1855. No survey, warrant, or treasury-right receipt is catalogued for the 1750 patent; LVA holds survey plats for Northern Neck grants only.
+- **Index or original:** index (derivative).
+- **Not read:** the Land Office patent images other than those held; Prince Edward 1754-57 tithables; Amelia deeds.
+- **Next:** Amelia order book images for 1750-52 beyond OCR; McConnaughey abstracts of Amelia unrecorded deeds and miscellaneous records (printed books); decide whether to mark Q-64 stalled.

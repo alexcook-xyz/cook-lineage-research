@@ -45,7 +45,7 @@ Weighing: this link rests on first name, wife's first name, and timing, with no 
 - The FamilySearch machine transcripts carried page-number errors; they are used only to find images.
 
 ## What to do next
-1. Amelia: the Land Office survey and warrant for Patents 29:316-317; Amelia order book 1 and 2 images for a George Cook in 1750-52 (not full-text searchable); Amelia tithables 1750-52.
+1. Amelia (Land Office index checked 2026-11-29: no survey or warrant is catalogued for Patents 29:316-317): Amelia order book 1 and 2 images for a George Cook in 1750-52 (not full-text searchable); Amelia tithables 1750-52.
 2. Orange and Spotsylvania tithables or quitrent rolls for 1750-52.
 3. The Choice patent (Louisa, 1755, C&P 6:110) and any patent citing the 25 May 1750 right.
 4. A second reader for pp. 248, 322, 332-333 (Orange) and Deed Book 12 pp. 43-45, and the `adversarial-reviewer` once links 1 and 2 are written up as proof statements.

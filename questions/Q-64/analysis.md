@@ -47,7 +47,7 @@ Status of this file: working analysis for the evidence analyst and the adversari
 4. A second reader for the key images (p. 251, DB 12 pp. 43-45, DB 10 pp. 323-324) before any of this is written as a conclusion.
 
 ## Searches that found nothing (logged in `logs/browser-1.md`)
-- FamilySearch full text, Amelia place filter, "George Cook": one hit (an Amelia road order of 1755 with Elkanah Jennings); no Orange link.
+- FamilySearch full text, Amelia place filter, "George Cook": one hit (an Amelia road order with Elkanah Jennings; FamilySearch labels its item 1755, but the image is OB 2 p. 372, the 26 Sept 1751 order, corrected 2026-11-30); no Orange link.
 - FamilySearch full text, Orange order books 5-6, "Cook" with "Amelia": no entry connecting a Cook with Amelia.
 - FamilySearch full text, "George Cook" "Harris's Creek" and "George Cook" Sarah "Amelia County": no hits.
 - Amelia order books 1-2 are not full-text searchable here; only the LVA images already held were read.

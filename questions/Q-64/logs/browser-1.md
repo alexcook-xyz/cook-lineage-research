@@ -221,3 +221,15 @@
 - **Index or original:** original (clerk's record copies).
 - **Not read:** each order-book page by eye; the general deed index (DGS 7897266-7); the Prince Edward vestry book and processioning, 1755-1774 (koha:365260), which may name George Cook's land and neighbours.
 - **Next:** the processioning returns, 1755-1774. The Orange 1752-53 tithables are still the open test for link 3.
+
+### 2026-11-30 - FamilySearch: St. Patrick's Parish vestry book and processionings, 1755-1774 (DGS 7895965)
+- **Goal:** A3 and FAN. Find George Cook's land and neighbours in the processioning returns.
+- **Search terms:** catalog koha:365260. Machine text of DGS 7895965 (102 images): `Cook` (3 hits), `Cooke` (0), `Guill` (0), `Wilkerson` (0), `Lockett` (1). `Fain`, `Grisham`, `Street` and `Mackie` failed with server errors 502/504 (rate limit); the searches were stopped.
+- **Coverage:** read on the images: image 73 (processioning return, 4 June 1760) and image 13 (parish levy, 26 Oct 1759). Image 66 was seen in machine text only.
+- **Result:** found; partial (later processionings not read)
+- **Findings:** [[S-st-patricks-vestry-book-fs-processioning-1755-1774-cook]].
+  - 4 June 1760, Venable and Simmons return: "George Cook, Joseph Street, Daniel Fain, Edward Grisham, [Alexander] Mackie, Lockett, Mr. Robert Donald Merchant in Glasgow did not give Attendance to have their land Processioned".
+  - 26 Oct 1759: Daniel Newman was paid for keeping Mary Cook until her death and burying her.
+  - Machine text: a John Cook was present at a 1760 processioning.
+- **Index or original:** original (the vestry book).
+- **Next:** read the 1763/64, 1767/68 and 1771/72 processionings by eye for the Venable/Simmons precinct, after the rate limit clears. The Orange 1752-53 tithables are still the open test for link 3.

@@ -1,8 +1,8 @@
 # Generation 8: George Cook Sr. ("the Testator") (d. by 21 Sep 1835)
 
 - **Lineage Position:** 5th Great-Grandfather / Generation 8
-- **Link Status (`Gen 7 → Gen 8`):** **Working Hypothesis (~75–80% Certainty)** — *Strongest Pittsylvania candidate; awaits Will Book 1:293–294 inspection*
-- **Link Status (`Gen 8 ← Gen 9`):** **Leading Hypothesis (~55–60% Certainty)** — *Fits Spotsylvania → Amelia/Prince Edward → Pittsylvania corridor and Musick cluster*
+- **Link Status (`Gen 7 → Gen 8`):** **Possible** — *Strongest Pittsylvania candidate; awaits Will Book 1:293–294 inspection. The grade also depends on whether the 1783 "Senor." and the 1837 "Senr Decd" are one man; Q-74 (`questions/Q-74/analysis.md`, 30 Nov 2026) grades that identity possible, and a George Cook is dead by 7 Jan 1815 beside Elijah Cook's old land, which the files below did not know.*
+- **Link Status (`Gen 8 ← Gen 9`):** **Possible** — *Fits Spotsylvania → Amelia/Prince Edward → Pittsylvania corridor and Musick cluster (grade as in Q-15 and LINK_TRACKER)*
 - **Candidate Father:** [George Cook (Amelia / Prince Edward, 1750–1771)](gen-09-colonial-piedmont-ancestor.md)
 - **Spouses:** Unknown first wife (possible mother of older children); **Sarah** (named in Will Book 1:293 index, 1835)
 
@@ -11,8 +11,8 @@
 ## Proof Summary: What Is Proven vs. Open
 
 - **Proven Historical Facts:** George Cook Sr. was an established, free white head of household on **Sandy Creek** in Pittsylvania County by 1782 (`7 white souls`), acquired ~100 acres on Sandy Creek from **George Cook Jr. and wife Ruth** in August 1783 (*DB 7:106–107*), obtained a 44-acre state grant on Upper Double Creek in 1785 (*Grants P:455*), and left a will proved **21 September 1835** (*Will Book 1:293*, indexed `"Sarah & his children"`). His 97-acre Sandy Creek tract adjoining Thomas Flippin was sold at auction in January 1837 (*DB 39:319–320*).
-- **What Remains Unproven (~75–80% Link to Gen 7):** Because *Will Book 1, pp. 293–294* sits on a restricted FamilySearch Center microfilm (`#007642302`), we have not yet read the full list of children inside the will to verify whether Generation 7 (**George B**, d. before Oct 1831) or his orphaned children are named.
-- **What Remains Unproven (~55–60% Link to Gen 9):** While the chronological alignment and Musick neighbor connection are rock solid, neither the 1780 nor 1783 Sandy Creek deeds state the genealogical relationship between George Cook Jr. and George Cook Sr. inline (both are arm's-length cash purchases).
+- **What Remains Unproven (link to Gen 7: possible):** Because *Will Book 1, pp. 293–294* sits on a restricted FamilySearch Center microfilm (`#007642302`), we have not yet read the full list of children inside the will to verify whether Generation 7 (**George B**, d. before Oct 1831) or his orphaned children are named.
+- **What Remains Unproven (link to Gen 9: possible):** While the chronological alignment and Musick neighbor connection are rock solid, neither the 1780 nor 1783 Sandy Creek deeds state the genealogical relationship between George Cook Jr. and George Cook Sr. inline (both are arm's-length cash purchases).
 
 ---
 

@@ -1,0 +1,36 @@
+---
+id: S-pittsylvania-db39-p319-320-wooding-to-williams-1837
+title: Pittsylvania Co., VA, Deed Book 39:319-320, Thomas H. Wooding, administrator with the will annexed of George Cook Senr. decd, to John Williams, 27 Jan 1837
+type: land
+source_class: original
+information_class: secondary
+evidence: indirect
+repository: Pittsylvania County Circuit Court Clerk, Chatham (via image in repo)
+accessed: 2026-11-30
+image: sources/va-pittsylvania/Pittsylvania_DB39_p319-320_EXACT.png
+---
+# S-pittsylvania-db39-p319-320-wooding-to-williams-1837
+
+## Citation
+Pittsylvania County, Virginia, Deed Book 39: 319-320, Thomas H. Wooding, late Sheriff and administrator with the will annexed of George Cook Senr. deceased, to John Williams, indenture 27 January 1837, proved and admitted to record at the clerk's office (day uncertain, see Notes); Pittsylvania County Circuit Court Clerk's Office, Chatham; digital image of a two-page spread, local file `sources/va-pittsylvania/Pittsylvania_DB39_p319-320_EXACT.png` (4781 x 3976 px). The image carries no catalog banner, film number or frame number, so its repository, film and image number are NOT confirmed from the image. The left page stamp reads "319". The right page stamp is overwritten and smudged; it reads as "320" only by position after 319 (inference). Do not confuse with `sources/archival-traps-misindexed/Pittsylvania_DB39_p319-320.png`, which shows a different spread (pp. 329-330; see the README there).
+
+Image read by the research lead (Claude) on 2026-11-30 from the local file, with 2.4x crops of the deed text on both pages. A blind second reading is requested (see Notes).
+
+## Transcription
+Verbatim from the image; line breaks not preserved; `[ ]` marks my uncertainty or an editorial note. The deed begins at the foot of p. 319. Above it on p. 319 is the end of an unrelated deed (Mary B. Nowlin to Emanuel Jones), which is not transcribed here.
+
+p. 319: "This Indenture made and entered into this 27th day of January in the year of Christ one thousand eight Hundred and thirty seven between Thomas H Wooding late Sheriff of Pitt-sylvania County and as such administrator With the Will annexed of George Cook Senr Decd of the first part and John Williams of the County aforesaid of the second part Whereas the said Thomas H Wooding late Sheriff of the County of Pittsylvania and as such administrator With the Will annexed of George Cook Senr deceased for and in consideration of the sum of one Hundred & seven Dollars sixty seven cents to him in hand paid at and before the ensealing and delivery of these presents the receipt whereof is hereby acknowledged hath bargained and sold unto the said John Williams his heirs &c forever one certain piece or parcel of Land lying and being in the County of Pittsylvania on Sandy Creek and Containing ninety seven acres according to the Will of the"
+
+p. 320: "said Cook which is bounded by the lands of Thomas Flippin [the second letter is l; the clerk's hand is cramped] & others Now therefor this indenture Witnesseth that for and in Consideration of the premises he the said Thomas H Wooding late Sheriff of Pittsylvania County and as such administrator With the Will annexed of George Cook Senr Decd hath and doth hereby grant bargain and sell unto the said John Williams his heirs &c the said tract of Land With all and singular its appurtenances to have and to hold the same to the only proper use behoof and benefit of him the said John Williams his heirs and assigns forever in fee simple and the said Thomas H Wooding late Sheriff and administrator as aforesaid for himself his heirs executors and administrators doth hereby Covenant to & with the said Williams his heirs executors and administrators that he the said Wooding late Sheriff & admr as aforesaid Will forever Warrant to the said Williams his Heirs executors and administrators such title to the said tract of land & premises as is vested in him as late Sheriff & admr as aforesaid and none other In testimony whereof the said Wooding hath hereto set his hand and affixed his seal this day and year first in this indenture Written"
+
+Signature: "Tho H Wooding [seal]". Witnesses: "Wm H Wooding / Nathl Wooding / Tho S Jones".
+
+Clerk's endorsement: "In the Clerks office of the County Court of Pittsylvania the 2[4 or 9]th day of January 1837 This Indenture from Thomas H Wooding Sheriff and as such administrator With the Will annexed of George Cook Decd to John Williams was proved by the oaths of two subscribing Witnesses and on the next day thereafter in the Clerks office aforesaid the same Was further proved by one other subscribing Witness to be the act and deed of said Wooding and admitted to record. Teste [signed] W H Tunstall Clk" Margin, both pages: "Exam'd".
+
+## Notes
+- **What it states about the dead man.** He is "George Cook Senr" (twice written "Sen^r Dec^d", once "Senr deceased"; the endorsement drops the suffix: "George Cook Decd"). He left a will. An administrator with the will annexed (c.t.a.) is acting, and that administrator is the late Sheriff, which implies (inference) that no executor named in the will qualified. The sale is of "one certain piece or parcel of Land ... on Sandy Creek and Containing ninety seven acres according to the Will of the said Cook which is bounded by the lands of Thomas Flippin & others". The price is $107.67.
+- **What it does not state.** No date of the will, no date of probate, no court order authorising the sale, no heirs, no widow, no children, no source of title (no earlier deed or grant recited), no metes and bounds, no other neighbour than Thomas Flippin ("& others"), no age of the decedent, and no mention of Jr., Ruth, Musick, or the 1783 deed. It does not say the acreage was measured: "ninety seven acres according to the Will" says the figure comes from the will's wording (inference: the figure is the will's, not a survey).
+- **Informant.** Thomas H. Wooding, administrator, for the terms; the clerk for the copy. Wooding was not a party to the original ownership, so his statements about Cook's land are secondhand from the will (information class: secondary). The deed is silent on the identity question this repo asks.
+- **Date of the endorsement.** The first numeral is 2; the second numeral looks like "4" in the clerk's hand. The deed is dated the 27th, so a proving on the 24th would precede the deed. The earlier repo summaries give "rec. 29 Jan 1837". I cannot confirm 24, 28 or 29 from this image. The deed that precedes it on p. 319 (Nowlin to Emanuel Jones) was admitted "the 30th day of January 1837", so the Cook deed was probably first proved on the 28th or 29th (inference from order in the book, not a reading). The note on the proving procedure ("two witnesses ... the next day thereafter ... one other") gives a second day.
+- **Same-day sale under another will.** The next deed on p. 320 (not transcribed here) is by the same Wooding as administrator c.t.a. of Margaret Henley decd to John Henley, also dated 27 Jan 1837. Wooding was thus clearing several estates by sale at once. Observation only.
+- **Second reader.** No blind second reading has yet been made. Readings I am less sure of: "Flippin" (medium-high), the proving day (see above), and "Wm H Wooding" (the witness; high on "Wooding", medium on the middle initial).

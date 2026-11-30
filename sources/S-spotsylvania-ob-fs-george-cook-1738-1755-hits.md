@@ -2,7 +2,7 @@
 id: S-spotsylvania-ob-fs-george-cook-1738-1755-hits
 title: Spotsylvania Co., VA, Order Books 1738-1749 and 1749-1755, FamilySearch full-text transcripts, "George Cook" (17 images)
 type: court
-source_class: original
+source_class: derivative
 information_class: primary
 evidence: indirect
 accessed: 2026-11-29

@@ -2,7 +2,7 @@
 id: S-orange-ob5-fs-fulltext-george-cook-hits
 title: Orange Co., VA, Order Book 5 (1747-1754), FamilySearch full-text transcripts, 29 images that contain "George Cook"
 type: court
-source_class: original
+source_class: derivative
 information_class: primary
 evidence: indirect
 accessed: 2026-11-29

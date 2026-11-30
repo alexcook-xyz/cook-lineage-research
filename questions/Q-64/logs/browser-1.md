@@ -195,3 +195,13 @@
 - **Findings:** [[S-prince-edward-misc-papers-typescript-polls-tithables-1754-1755]]. "George Coock" voted for Joseph Morton, 22 Mar 1754. "George Cook" voted for Charles Anderson, 17 July 1754. "George Cook 1" is on Ewing's 1755 list (p. 3), and his 1753 Amelia neighbours (Elkanah and Robert Jennings, Andrew Porter, the Hills, the Simmonses, John Phips) are on p. 2 of the same list. He is not on Scott's 1755 list or the Dec 1755 Anderson poll. A John Cook voted in July 1754, and "John Cock" kept a list of tithables on Ewing's 1755 list.
 - **Index or original:** derivative (a 1939 certified typescript of the loose papers). The originals were not seen.
 - **Next:** read typescript pp. 10 onward for George Cook to 1769 (A3). Compare with the originals at the LVA if a proof depends on them. The Orange 1752-53 lists are still unread.
+
+### 2026-11-30 - FamilySearch: Prince Edward typescript, 1757-1789 (DGS 7832038)
+- **Goal:** follow George Cook in Prince Edward from 1755 to the sales of 1768 and 1771 (A3).
+- **Search terms:** the typescript's own surname index (images 299-315): "Cook, Cooke, Coock", "Cox, Cock, Cocks".
+- **Coverage:** index p. 4 (image 301) read. All indexed Cook pages read: pp. 1, 2, 6, 14, 15, 17, 22, 35 (images 261, 263, 267, 276, 277, 279, 284, 297). The other pages of the 1757-1789 section were not read page by page.
+- **Result:** found
+- **Findings:** [[S-prince-edward-misc-papers-typescript-polls-tithables-1754-1755]]. The index gives George at pp. 1, 2, 6 and 15 only. P. 15 is Peter Legrand's poll, 17 July 1758: "George Cook". P. 17 is Abner Nash's poll, same day: "John Cooke". P. 14 is Thomas Scott's 1757 list: "Jno. Cook 1". P. 22 is Thomas Haskins's 1769 list: "Thom. Cook - Mary & Lean (3)". P. 35 is the 1789 Venable poll: "John Cook".
+- **Correction:** the p. 1 Anderson poll is typed "17th day of July, 1754". Its copy was sworn by Sheriff James Wimbish before Thomas Scott on "July 21st, 1758", exactly as on the 17 July 1758 Nash poll, and George Cook voted on both the Anderson and Legrand polls. So the p. 1 poll is probably of 17 July 1758 (inference). The 2026-11-30 entry above, which reads it as 1754, is corrected by this one.
+- **Index or original:** derivative (1939 typescript).
+- **Next:** read the originals of the Prince Edward polls (LVA) to settle the p. 1 date; the Prince Edward deeds and order books for A3 (1768, 1771); the Orange 1752-53 lists.

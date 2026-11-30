@@ -35,8 +35,15 @@ Is the George Cook who swore in Orange County court on 25 May 1750 that he was i
   - A2, the road hand: George Cook on James Walker's road crew, Amelia court of 26 Sept 1751 (Amelia OB 2 pp. 371-373, images held; [[S-vtrc-amelia-road-orders-1735-1753-george-cook]]). The order does not name his land.
   - A2b, the tithable: "Geo. Cook" on John Nash's list of tithables, Amelia, 10 June 1753 (image read by Claude), between the Simmons and the Jennings households; Robert and Elkanah Jennings, his road-crew neighbour of 1751, are listed next to him. No George Cook is on Nash's lists of June 1750, 1751 or 1752 ([[S-amelia-tithables-fs-nash-lists-1750-1753]]). A2 = A2b by neighbours is an inference.
   - A2c, the Prince Edward freeholder: "George Coock" voted in the Prince Edward burgess poll of 22 Mar 1754 (Joseph Morton's poll), and "George Cook" voted on 17 July 1758 (Peter Legrand's poll). He also voted in Charles Anderson's poll, typed "17th day of July, 1754" but probably of 17 July 1758: same day and month, same sheriff, and the same sworn date, 21 July 1758, as the 1758 polls. "George Cook 1" is on Ewing's 1755 list of tithables "from Buffalo to the County Line", with the same Jennings, Porter, Hill and Simmons neighbours ([[S-prince-edward-misc-papers-typescript-polls-tithables-1754-1755]]; a 1939 typescript, derivative). A voter had to be a freeholder (context), so a George Cook held land in Prince Edward by March 1754. This fits A1's 400 acres on Harris's Creek, but the polls do not name his land.
-  - A3, the seller: George Cook, wife Sarah, sold the Harris's Creek land in 1768 and 1771 (Prince Edward deeds; PE OB 4:109-110). **No source note yet in this repo for these records**; they rest on earlier work and must be cited before link 3 can be used in a proof.
-  - A1 = A2 = A3 is itself an inference: A2 names no land, and A1 names no wife. The join is the place (Harris's Creek lay in the part of Amelia that became Prince Edward in 1754), the neighbours on the 1751 crew who later appear beside George Cook in Prince Edward, and A3's sale of the same tract.
+  - A3, the seller (images read by Claude 2026-11-30):
+    - 18 Apr 1768: "George Cook of Prince Edward county" sold Alexander Guill 150 acres "on the Branches of Harrisses Creek" and acknowledged the deed at the April 1768 court (DB 3 pp. 365-366).
+    - 20 May 1768: "Sarah the wife of George Cooke" was privily examined and released dower in "certain lands conveyed by the [said] George" (order book).
+    - 6 Apr 1771: George Cook sold Lovel Wilkerson 250 acres "on the head Branches of Harrisses Creek ... with patent bearing date the third day of November M D C C [L] it being all that tract of Land he the sd George Cook now Possesses and lives on" (DB 4 pp. 67-68).
+    - Sources: [[S-prince-edward-db3-db4-fs-cook-guill-1768-cook-wilkerson-1771]]; [[S-prince-edward-ob4-fs-george-cook-1760-1770]].
+    - Also in Prince Edward: in Sept 1760 one tithable was added under his name and he was "Excused from paying County Levy"; he witnessed a 1765 deed with Elkanah Jennings (machine text).
+  - **A1 = A3 by document:** the 1771 deed recites a patent of 3 November [1750] for land on the head branches of Harris's Creek. The 1768 and 1771 tracts, 150 + 250 acres, make the patent's 400. The last numeral of the date is read with some doubt.
+  - **A3's wife is Sarah,** by the 1768 dower release. That the release is for the Guill land is an inference: it is the only George Cook conveyance near that date.
+  - **A2 = A2b = A2c = A3 by neighbours (inference):** Elkanah Jennings is beside George Cook on the 1751 road crew, the 1753 Amelia list and Ewing's 1755 list, and witnessed with him in 1765.
 
 ## Link 1: S and O are one man
 Evidence for:
@@ -99,7 +106,7 @@ Weighing: name, wife's first name, and timing, with no document joining the coun
 ## Conclusion by link (not reviewed)
 - Spotsylvania man = Orange man: probable (chancery papers, 2026-11-29).
 - Oath-taker = Orange man: possible.
-- Orange man = Amelia man: possible; A1 = A2 = A3 is itself an inference.
+- Orange man = Amelia man: possible. Within the Amelia/Prince Edward record, A1 = A3 is now joined by the 1771 deed's patent recital, A3's wife is Sarah (1768), and A2 to A3 is joined by neighbours. No Amelia or Prince Edward record names Orange or Spotsylvania.
 - Therefore the oath-taker = the Amelia patentee: possible. Q-64 is not resolved at the GPS standard.
 - Origin: the oath says "from great Brittain" and nothing else. Nothing gives the place in Great Britain or the date of arrival.
 
@@ -118,7 +125,7 @@ Not yet searched, in the order planned:
 5. Spotsylvania 1749-55 order book (the "Cook" index entry, image 287) and Deed Books E-F.
 6. A regional list of every George Cook in Spotsylvania, Orange, Culpeper, Louisa, Amelia and Prince Edward, 1740-55.
 7. A FAN table for S, O and A (witnesses, sureties, neighbours, crew members).
-8. Prince Edward deeds and order books 1754-71 for A3, with source notes.
+8. Done 2026-11-30: Prince Edward deeds (DB 1-5, 1754-1783) and order books (1754-1785), by machine text, with the key entries read on the images. The deeds of 1768 and 1771, the 1768 dower release and the 1760 levy entries are in [[S-prince-edward-db3-db4-fs-cook-guill-1768-cook-wilkerson-1771]] and [[S-prince-edward-ob4-fs-george-cook-1760-1770]]. Neither deed nor any order-book entry names Orange, Spotsylvania or an earlier residence.
 9. The Choice patent (Louisa, 1755, C&P 6:110).
 
 ## Source reliability notes

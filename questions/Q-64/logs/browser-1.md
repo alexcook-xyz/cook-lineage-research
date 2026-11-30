@@ -205,3 +205,19 @@
 - **Correction:** the p. 1 Anderson poll is typed "17th day of July, 1754". Its copy was sworn by Sheriff James Wimbish before Thomas Scott on "July 21st, 1758", exactly as on the 17 July 1758 Nash poll, and George Cook voted on both the Anderson and Legrand polls. So the p. 1 poll is probably of 17 July 1758 (inference). The 2026-11-30 entry above, which reads it as 1754, is corrected by this one.
 - **Index or original:** derivative (1939 typescript).
 - **Next:** read the originals of the Prince Edward polls (LVA) to settle the p. 1 date; the Prince Edward deeds and order books for A3 (1768, 1771); the Orange 1752-53 lists.
+
+### 2026-11-30 - FamilySearch: Prince Edward deeds 1754-1783 and order books 1754-1785
+- **Goal:** A3. Find the 1768 and 1771 sales and Sarah's dower release, and any recital of the patent or of an earlier residence.
+- **Search terms:** catalog koha:362164 (deeds) and koha:375513 (order books). In the machine text of DGS 8153028 (DB 1-3, 1754-1771) and DGS 8153025 (DB 4-5, 1771-1783): `"George Cook"`, `"George Cooke"`, `"Geo Cook"`, `Cook Sarah`, `Cook Harris`, `Cook Harrisses`, `Cooke`. In DGS 7897268 (OB 1-4, 1754-1770) and DGS 7897269 (OB 5-7, 1771-1785): `"George Cook"`, `"George Cooke"`, `"Geo Cook"`, `"Sarah Cook"`, `Cook Guill`, `Cook Wilkerson`.
+- **Coverage:** every machine-text hit was listed. Read on the images: DB 3 images 692-693 (pp. 365-366), DB 4 image 219 (pp. 67-68), and OB images 313, 315 and 625.
+- **Result:** found
+- **Findings:** [[S-prince-edward-db3-db4-fs-cook-guill-1768-cook-wilkerson-1771]], [[S-prince-edward-ob4-fs-george-cook-1760-1770]].
+  - Cook to Guill, 18 Apr 1768: 150 acres on the branches of Harris's Creek, acknowledged April Court 1768.
+  - Sarah, wife of George Cooke, released dower, 20 May 1768.
+  - Cook to Wilkerson, 6 Apr 1771: 250 acres on the head branches of Harris's Creek, "with patent bearing date the third day of November MDCC[L]", all the land he then lived on. Proved June and 16 Sept 1771.
+  - Sept 1760: one tithable added under George Cook, and George Cook excused from the county levy.
+  - Machine text only: suits 1759-1770; witness with Elkanah Jennings, 1765; Guill's land "adjoining to George Cooke", 1769.
+  - OB 5-7: no George Cook in the machine text.
+- **Index or original:** original (clerk's record copies).
+- **Not read:** each order-book page by eye; the general deed index (DGS 7897266-7); the Prince Edward vestry book and processioning, 1755-1774 (koha:365260), which may name George Cook's land and neighbours.
+- **Next:** the processioning returns, 1755-1774. The Orange 1752-53 tithables are still the open test for link 3.

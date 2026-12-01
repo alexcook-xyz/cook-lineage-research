@@ -1,0 +1,67 @@
+# Q-74 log, record group 4: the 1812-1815 George Cooks (DB 18:68, DB 18:527, Wilson deeds)
+
+### 2026-11-30 — DB 18:68, closing page (image held)
+- **Searcher:** research lead (Claude)
+- **Goal:** Did the grantor Jr. die before 7 Jan 1815? Who else is named?
+- **Search terms:** none; read `sources/va-pittsylvania/george-cook-jr-deed-clark-1812-db18-p68.jpg` on the image.
+- **Coverage:** the closing page only. The opening page (parties, date, tract, bounds) is not held.
+- **Result:** found, but it does not decide Jr.'s fate.
+- **Findings:** signatures "George Cook" and "Ruth Cook"; witnesses Thomas Clark, Leonard Clark, "George Cook"; executed in "the thirty fifth year" of the Commonwealth; court of 17 Aug 1812 proves it "by the oaths of three subscribing Witnesses". Visible bound call: "the said Clark line". No suffix on any George Cook. A George Cook (the witness) was alive on 17 Aug 1812. Nothing on the page says the grantor was alive or dead then.
+- **Index or original:** original image (book copy).
+- **Next:** read the opening page; read DB 18:527.
+
+### 2026-11-30 — FamilySearch image C9R1-SSCK-K (Wilson deed, 1812)
+- **Searcher:** research lead (Claude), built-in browser, user's signed-in FamilySearch session
+- **Goal:** read the Wilson deed that calls "George Cook Senr".
+- **Search terms:** ark `3:1:3Q9M-C9R1-SSCK-K` (the first try without the `3Q9M-` prefix gave an empty viewer and a 404 from image-data; the full ark opened).
+- **Coverage:** opened to film 007672667, image 317 of 584 ("Deed books, 1767-1901 (with wills 1767-1820)"). Viewed at screen size only.
+- **Result:** not read. At the viewer's size the hand is not legible, and I did not confirm that this spread holds the Wilson deed. I did not guess a reading.
+- **Next:** a full-size image is needed (download or higher-zoom capture, which needs the user's go-ahead). Not attempted: C9PX-L4TG, DB 18:527, a will, inventory or sale of a George Cook 1812-1815, the 1813-1816 land tax lists.
+
+### 2026-11-30 - Muse request M-1 ingested (1812 Wilson deeds and DB 18 near p. 527)
+- **Searcher:** Muse (user-run), ingested by Claude. Files: inbox/Q-74/M-1/ (gitignored).
+- **Goal:** full-size images of ark C9R1-SSCK-K, ark C9PX-L4TG, and DB 18 p. 527.
+- **Search terms:** the two arks; Catalog browse, Pittsylvania, "Deeds, Vols. 17-18 1810-1814" (film 007672667).
+- **Coverage:** five image files; Muse reports 10 page views; no block.
+- **Result:** partial. Items 1 and 2 found and read by me on the images. Item 3 NOT found: Muse reported page 527, but I read the printed page numbers on its image 579 as 537-538 and on image 580 as 539-540. Page 527 is probably about five images earlier (about image 574). Not seen.
+- **Findings:** both Wilson deeds name "George Cook Senr" as a Sandy Creek neighbour, not "Junr". No George Cook on pp. 537-540 as I read them (Dupuy to Adams, Dodson to Wilson, Echols deeds, Dickerson to Gregory). Muse's own transcriptions were wrong in places (grantor, date, suffix, "Dodson" read as "Cook") and are not used.
+- **Index or original:** images of the originals.
+- **Next:** pull film 007672667 images 573-575 for page 527; check whether ark C9R1-SSCC-B is the same deed as C9PX-L4TG.
+
+### 2026-11-30 - Muse request M-2 ingested (DB 18:525-530 and ark C9R1-SSCC-B)
+- **Searcher:** Muse (user-run, download only, no transcription), ingested by Claude. Files: inbox/Q-74/M-2/ (gitignored).
+- **Goal:** the image of DB 18 p. 527 and its neighbours; the image at ark C9R1-SSCC-B.
+- **Search terms:** ark C9R1-SSCK-K, then image number 574 on film 007672667; ark C9R1-SSCC-B.
+- **Coverage:** images 573, 574, 575 and 354 of film 007672667. FamilySearch showed no machine text or index for any of them. Muse first hit a sign-in page; the user signed in and the run finished.
+- **Result:** found.
+- **Findings (read by me on the images):** image 574 = DB 18 pp. 527-528: George Cook and Ruth Cook his wife to Evan W. Echols, 9 July 1814, proved 15-16 Aug 1814 ([[S-pittsylvania-db18-p527-528-cook-to-echols-1814]]). Image 354 = the Boulton to Wilson deed, the same page as film 007646011 image 353 (DB 18:126-127 by my reading; Muse said 263). Images 573 and 575 (pp. 525-526, 529-530) not read by me beyond the page numbers.
+- **Index or original:** images of the originals.
+- **Next:** any will, inventory or sale of a George Cook dated Jul 1814 to Jan 1815; the 1813-1816 land tax lists.
+
+### 2026-11-30 - Accounts-current general index, Co- pages (held image) and FamilySearch catalog survey
+- **Searcher:** research lead (Claude)
+- **Goal:** any inventory, sale or account of a George Cook estate c. 1814-1815.
+- **Search terms:** read `sources/va-pittsylvania/Pittsylvania_AC_Index_Cook.png` (General Index No. 1 to Accounts Current, pp. 72-73); FamilySearch catalog, place Pittsylvania, subject Probate records.
+- **Coverage:** index pp. 72-73, the first two pages of the Co- group, Books 1-19 (1780s-1850s). Catalog: 16 probate titles listed.
+- **Result:** nothing found for 1812-1822. The first George Cook entry is Inv & app 7:210, May 1823 ([[S-pittsylvania-ac-general-index-1-p72-73-co]]). Catalog: the general index to wills v. 1 and Will Book 1 (1814-1845) are on film 33258, DGS 7642302 (koha:1137480); accounts current nos. 5-7 (1812-1824) are DGS 7646034.
+- **Index or original:** index (derivative).
+- **Next:** Muse request M-3 for the will index (Co-) and the first pages of Will Book 1.
+
+### 2026-11-30 - Muse request M-3 ingested (general index to wills v. 1; Will Book 1)
+- **Searcher:** Muse (user-run), ingested by Claude. Report: inbox/Q-74/M-3/M-3.result.md (gitignored).
+- **Goal:** the Co- pages of the general index to wills v. 1 and the first pages of Will Book 1 (1814-1845).
+- **Search terms:** catalog koha:1137480, film 33258, DGS 7642302 (items 1-3).
+- **Coverage:** none. Three sessions, all signed in.
+- **Result:** inaccessible. The viewer showed "Image Restricted"; the catalog says the film is viewable only at a FamilySearch Center (or affiliate library). No image viewed, nothing downloaded.
+- **Index or original:** neither.
+- **Next:** view DGS 7642302 at a FamilySearch Center or affiliate library, or ask the Pittsylvania Circuit Court Clerk or the Library of Virginia for the will index (Cook) and WB 1 entries of 1814-1815. Will Book 1 also holds the will of the George Cook Senr who died before 1837 (WB 1:293-294).
+
+### 2026-11-30 - Muse request M-4 ingested (county court order book v. 16, Aug 1814 to Feb 1815)
+- **Searcher:** Muse (user-run, download only), ingested by Claude. Files: inbox/Q-74/M-4/ (gitignored), 57 images.
+- **Goal:** any court order proving a will or granting administration for a George Cook, Aug 1814 to Feb 1815.
+- **Search terms:** FamilySearch film 33314, DGS 8191469 ("Court records (or order books), v. 16-18, 1813-1818"); v. 16 front index images 7-8 (letter C); court images 174-228 (August Court 1814 to February Court 1815, about pp. 330-439).
+- **Coverage:** the C section of the v. 16 index (read by me on the full images, cropped); the court pages are being read by parallel readers with an independent second read of every Cook hit (results to follow).
+- **Result (index):** no entry for a George Cook will, executor, administration or appraisal in v. 16 (June 1813 to 1815). Cook entries: "Cooks Exors vs Watson &c" (28, 16[?]); "Cooks Exors vs Thomas &c" (121); "Cooks Exors vs Muse &c" (309); "Cook vs Roberts" (343); "Cook Harman Jr the same" [reimbursed or exempted for taxes] (410). The executors' suits start in 1813, so that testator died before mid-1813; his name is not in the index entry.
+- **Index or original:** the volume's own index (original, clerk's hand).
+- **Result (court pages, added after the workflow finished):** read in full by eight parallel readers with blind second reads of every Cook hit ([[S-pittsylvania-county-court-orders-v16-1814-1815-cook]]). George Cook appears only in the proof of the Cook-Echols deed (15 and 16 Aug 1814) and the recording of the Clark et al. to Simpson deed (Feb 1815). About 117 probate orders for about 60 decedents; none for any Cook. Nothing found for a George Cook will or administration, Aug 1814 to Feb 1815.
+- **Next:** read the "Cooks Exors" suit entries at v. 16 pp. 16/28, 121 and 309 (about images 30-33, 78-80 and 173) to learn whose executors they were.

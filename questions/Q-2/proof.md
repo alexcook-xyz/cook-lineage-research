@@ -1,6 +1,7 @@
 ---
 question: Q-2
 conclusion_confidence: proven
+status: resolved
 ---
 
 # Q-2 Proof — George William Cook's household, Adair County, 1880–1930

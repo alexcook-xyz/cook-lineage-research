@@ -1,5 +1,6 @@
 ---
 question: Q-2
+status: resolved
 ---
 
 # Q-2 Analysis — Collateral households of George William Cook, Adair County, 1880–1930

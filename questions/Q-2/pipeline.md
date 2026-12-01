@@ -1,5 +1,6 @@
 ---
 question: Q-2
+status: resolved
 ---
 
 # Q-2 Pipeline Record
@@ -18,6 +19,8 @@ Branch: `q/2-adair-censuses-collaterals` (created 2026-11-28 from main at efda73
 | 7 validate | Manual gate checklist (genealogy_repo_validate_muse), zero errors | pass (manual, 2026-11-28) — folder complete (plan, log searches 1–10, pipeline, analysis, proof, review, 6 source files, 9 M-request files); no TODO markers; conclusion_confidence consistent (proven, scoped); every source file cites its plate and all seven plates are committed in `sources/ky-adair/`; cross-layer counts and citations agree (verified again in review cycle 9). Zero errors. Manual check, not a script run |
 | 8 knowledge | knowledge: | complete — James Cook (b. ~1920–21), second son of George W. and Anna, added to `people/gen-05-george-william-cook.md` with the 1930 census citation; the Q-2 census record set and the will-plate correction also recorded there. Reusable lessons (defective-plate check, viewer-confirmed-but-no-artifact download trap, FamilySearch 1920 collection ID 1488411) are documented in review.md/log.md for the next question |
 | 9 close | plan.md status resolved/stalled; PR opened; closing comment posted; PR merged once gates pass (blanket approval incl. merge, Alex 2026-11-28) | complete — plan.md status: resolved; closing summary at comment-draft.md and in the body of PR #52 (https://github.com/alexcook-xyz/cook-lineage-research/pull/52), **merged 2026-11-28, merge commit afae970**. Note: GitHub issue #2 was deleted on 2026-11-28 during a separate issue-cleanup run (API: "This issue was deleted"), so there was no issue to auto-close or comment on. This stage-9 completion line was pushed to the question branch after the merge as the bookkeeping record |
+
+Stage 7 note (2026-11-30): `tools/validate.py` was run as a script after adding `status` and `verdict` frontmatter to analysis.md, proof.md, review.md and pipeline.md; it reported 0 errors. The 2026-11-28 pass above was the manual checklist.
 
 Stage 1 note (2026-11-28): first `create_branch` attempt returned 403 "Resource not accessible by integration" (GitHub App had no write access to the repo). Alex granted all repos in the app installation, and the branch was created from main at efda738. These question files were drafted locally first, then committed in one snapshot push.
 

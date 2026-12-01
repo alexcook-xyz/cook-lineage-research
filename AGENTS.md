@@ -8,32 +8,6 @@ https://github.com/alexcook-xyz/genealogy-agent-skills/blob/main/CONVENTIONS.md.
 Codex does the main work. Claude does one narrow job: the **second read of tough
 documents** (see "Second read with Claude" below).
 
-## First task (one time): fix Q-2 validator errors
-
-Play the **Clerk** role. This is a frontmatter fix only. Make no research judgments and change no
-body text, conclusions, or confidence grades. Delete this whole section when it is done.
-
-Run `py tools/validate.py .` (or `python3`). It currently reports 5 errors, all in `questions/Q-2/`:
-- `analysis.md`, `proof.md`, `review.md`, `pipeline.md`: frontmatter has no `status:`.
-  Allowed values are `open`, `in-progress`, `resolved`, `stalled`. Q-2's `plan.md` is `resolved`
-  and PR #52 is merged, so use `resolved`.
-- `review.md`: frontmatter needs `verdict: pass` or `verdict: fail`.
-  Read the last `## Cycle` section in the file. Use `pass` only if the last cycle says
-  `verdict: **pass**`. If it does not, stop and tell the human.
-  Also add `status: resolved` and a `reviewer:` line that names the reviewer as the file records it
-  (fresh-context subagents), not a made-up name.
-
-Rules for this task:
-- Edit only the frontmatter block (between the first two `---` lines) of those four files.
-- Keep `question: Q-2` and, in `proof.md`, keep `conclusion_confidence: proven`.
-- Run the validator again. Zero errors is the goal. If a new error appears that this list does not
-  cover, fix it only if it is also frontmatter. Otherwise stop and report it.
-- Do not edit `tools/validate.py` to make errors go away.
-- `pipeline.md` stage 7 says "manual, not a script run". After the validator passes, add one line under
-  the stage table saying the script was run on the date and passed. Do not rewrite the table.
-- Commit on a branch with one commit: `research(Q-2): add status/verdict frontmatter so validate.py passes`.
-  Do not push or merge unless the human says so.
-
 ## Non-negotiable rules
 
 - No fact without a `[[S-...]]` source. Label inference as inference.
